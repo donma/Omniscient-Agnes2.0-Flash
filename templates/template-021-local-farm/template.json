@@ -1,0 +1,14 @@
+{
+  "id": "template-021",
+  "slug": "local-farm",
+  "name": "Local Farm",
+  "description": "適合在地農場的綠色大地農產故事長卷軸網站。",
+  "industry": "農場",
+  "industryCategory": "地方品牌",
+  "colorTheme": "綠色大地",
+  "backgroundMode": "light",
+  "layoutType": "Storytelling 長卷軸",
+  "pageCount": 12,
+  "hasZip": false,
+  "generatedBy": "agnes-2.0-flash"
+}

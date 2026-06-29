@@ -1,0 +1,323 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW" lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PULSE FESTIVAL 音樂節常見問題與購票須知，包含退票政策、入場規定、交通資訊等完整解答。">
+    <meta name="keywords" content="PULSE FESTIVAL, 音樂節, 常見問題, 購票須知, FAQ, 退票政策">
+    <meta name="author" content="PULSE FESTIVAL">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="常見問題 | PULSE FESTIVAL 音樂節">
+    <meta property="og:description" content="PULSE FESTIVAL 音樂節常見問題與購票須知完整解答。">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_TW">
+    <title>常見問題 | PULSE FESTIVAL 音樂節</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --purple-primary: #8B5CF6; --purple-dark: #6D28D9; --purple-deeper: #4C1D95; --black-bg: #0A0A0A; --dark-bg: #1A1A2E; --card-bg: #16162A; --text-light: #E5E5E5; --text-muted: #A0A0B0; --accent-pink: #EC4899; }
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: var(--black-bg); color: var(--text-light); overflow-x: hidden; }
+        a { color: var(--purple-primary); text-decoration: none; }
+        a:hover { color: var(--accent-pink); }
+        /* Fixed Header */
+        .navbar { background: rgba(10,10,10,0.95) !important; backdrop-filter: blur(15px); border-bottom: 1px solid rgba(139,92,246,0.2); padding: 0.8rem 0; transition: all 0.3s ease; }
+        .navbar.scrolled { padding: 0.5rem 0; box-shadow: 0 4px 30px rgba(139,92,246,0.15); }
+        .navbar-brand { font-weight: 900; font-size: 1.5rem; letter-spacing: 2px; color: #fff !important; }
+        .navbar-brand span { color: var(--purple-primary); }
+        .nav-link { color: var(--text-muted) !important; font-weight: 500; padding: 0.5rem 1rem !important; transition: color 0.3s; position: relative; }
+        .nav-link:hover, .nav-link.active { color: #fff !important; }
+        .nav-link::after { content: ''; position: absolute; bottom: 0; left: 50%; width: 0; height: 2px; background: var(--purple-primary); transition: all 0.3s; transform: translateX(-50%); }
+        .nav-link:hover::after, .nav-link.active::after { width: 60%; }
+        .btn-cta { background: linear-gradient(135deg, var(--purple-primary), var(--accent-pink)); color: #fff; border: none; font-weight: 700; padding: 0.65rem 2rem; border-radius: 50px; letter-spacing: 1px; transition: all 0.3s; box-shadow: 0 4px 15px rgba(139,92,246,0.4); }
+        .btn-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(139,92,246,0.6); color: #fff; }
+        .mobile-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
+        /* Mobile Drawer */
+        .mobile-drawer { position: fixed; top: 0; right: -100%; width: 300px; height: 100vh; background: var(--dark-bg); z-index: 1050; transition: right 0.4s ease; padding: 80px 30px 30px; overflow-y: auto; box-shadow: -5px 0 30px rgba(0,0,0,0.5); }
+        .mobile-drawer.show { right: 0; }
+        .drawer-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 1040; opacity: 0; visibility: hidden; transition: all 0.3s; }
+        .drawer-overlay.show { opacity: 1; visibility: visible; }
+        .drawer-close { position: absolute; top: 20px; right: 20px; background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
+        .mobile-drawer .nav-link { display: block; padding: 1rem 0 !important; font-size: 1.1rem; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .mobile-drawer .nav-link::after { display: none; }
+        .mobile-drawer .btn-cta { width: 100%; margin-top: 1.5rem; text-align: center; }
+        /* Page Header */
+        .page-header { background: linear-gradient(135deg, var(--dark-bg) 0%, var(--purple-deeper) 100%); padding: 6rem 0 3rem; text-align: center; position: relative; overflow: hidden; }
+        .page-header::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(139,92,246,0.1) 0%, transparent 70%); animation: pulse 4s ease-in-out infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        .page-header h1 { font-weight: 900; font-size: 3rem; letter-spacing: 3px; margin-bottom: 1rem; }
+        .page-header p { font-size: 1.2rem; color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+        /* FAQ Section */
+        .faq-section { padding: 4rem 0; }
+        .faq-category { margin-bottom: 3rem; }
+        .faq-category-title { font-weight: 700; font-size: 1.5rem; color: var(--purple-primary); margin-bottom: 1.5rem; padding-left: 1rem; border-left: 4px solid var(--accent-pink); }
+        .accordion-item { background: var(--card-bg); border: 1px solid rgba(139,92,246,0.15); border-radius: 12px !important; margin-bottom: 1rem; overflow: hidden; }
+        .accordion-button { background: var(--card-bg) !important; color: var(--text-light) !important; font-weight: 600; font-size: 1.05rem; padding: 1.2rem 1.5rem; box-shadow: none !important; }
+        .accordion-button:not(.collapsed) { background: rgba(139,92,246,0.1) !important; color: var(--purple-primary) !important; }
+        .accordion-button::after { filter: invert(1); }
+        .accordion-button:not(.collapsed)::after { filter: invert(0.5) hue-rotate(180deg); }
+        .accordion-body { color: var(--text-muted); padding: 1.2rem 1.5rem; line-height: 1.8; }
+        .accordion-body ul { padding-left: 1.2rem; }
+        .accordion-body ul li { margin-bottom: 0.5rem; }
+        /* Footer */
+        .site-footer { background: var(--dark-bg); border-top: 1px solid rgba(139,92,246,0.15); padding: 4rem 0 2rem; }
+        .footer-col h5 { font-weight: 700; color: #fff; margin-bottom: 1.5rem; font-size: 1.1rem; }
+        .footer-col h5::after { content: ''; display: block; width: 40px; height: 3px; background: var(--purple-primary); margin-top: 0.5rem; border-radius: 2px; }
+        .footer-col p, .footer-col a { color: var(--text-muted); font-size: 0.95rem; line-height: 2; }
+        .footer-col a:hover { color: var(--purple-primary); padding-left: 5px; transition: all 0.3s; }
+        .footer-col ul { list-style: none; padding: 0; }
+        .footer-col ul li { margin-bottom: 0.3rem; }
+        .social-icons a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: rgba(139,92,246,0.1); color: var(--purple-primary); margin-right: 0.5rem; transition: all 0.3s; }
+        .social-icons a:hover { background: var(--purple-primary); color: #fff; transform: translateY(-3px); }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.05); margin-top: 3rem; padding-top: 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.9rem; }
+        /* Back to Top */
+        .back-to-top { position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border-radius: 50%; background: linear-gradient(135deg, var(--purple-primary), var(--accent-pink)); color: #fff; border: none; font-size: 1.2rem; cursor: pointer; opacity: 0; visibility: hidden; transition: all 0.3s; z-index: 1000; box-shadow: 0 4px 15px rgba(139,92,246,0.4); }
+        .back-to-top.show { opacity: 1; visibility: visible; }
+        .back-to-top:hover { transform: translateY(-5px); }
+        @media (max-width: 991px) { .mobile-toggle { display: block; } .navbar-collapse { display: none !important; } .page-header h1 { font-size: 2rem; } .page-header { padding: 5rem 0 2rem; } }
+        @media (max-width: 767px) { .page-header h1 { font-size: 1.7rem; } .faq-category-title { font-size: 1.2rem; } }
+    </style>
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "WebPage", "name": "常見問題 - PULSE FESTIVAL", "description": "PULSE FESTIVAL 音樂節常見問題與購票須知", "url": "/faq.html", "mainEntity": { "@type": "FAQPage", "mainEntity": [{ "@type": "Question", "name": "可以退票嗎？", "acceptedAnswer": { "@type": "Answer", "text": "門票售出後原則上不接受退票，但若活動取消將全額退款。" }}]} }
+    </script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><span>PULSE</span> FESTIVAL</a>
+            <button class="mobile-toggle" id="menuToggle" aria-label="開啟選單"><i class="fas fa-bars"></i></button>
+            <div class="navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lineup.html">演出陣容</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">日程表</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ticketing.html">購票須知</a></li>
+                    <li class="nav-item"><a class="nav-link" href="venue.html">場地資訊</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="faq.html">常見問題</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">選物文章</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">聯絡我們</a></li>
+                    <li class="nav-item ms-3"><a class="btn btn-cta" href="ticketing.html">立即購票</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Mobile Drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <button class="drawer-close" id="drawerClose" aria-label="關閉選單"><i class="fas fa-times"></i></button>
+        <a class="nav-link" href="index.html">首頁</a>
+        <a class="nav-link" href="lineup.html">演出陣容</a>
+        <a class="nav-link" href="schedule.html">日程表</a>
+        <a class="nav-link" href="ticketing.html">購票須知</a>
+        <a class="nav-link" href="venue.html">場地資訊</a>
+        <a class="nav-link active" href="faq.html">常見問題</a>
+        <a class="nav-link" href="blog.html">選物文章</a>
+        <a class="nav-link" href="contact.html">聯絡我們</a>
+        <a class="btn btn-cta" href="ticketing.html">立即購票</a>
+    </div>
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container position-relative">
+            <h1><i class="fas fa-question-circle me-2"></i>常見問題</h1>
+            <p>關於 PULSE FESTIVAL 音樂節，你最想知道的答案都在这里</p>
+        </div>
+    </section>
+    <!-- FAQ Content -->
+    <section class="faq-section">
+        <div class="container">
+            <!-- 購票相關 -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-ticket-alt me-2"></i>購票相關</h2>
+                <div class="accordion" id="faqTicketing">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Q1：可以購買幾張門票？</button></h3>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqTicketing">
+                            <div class="accordion-body">每張身份證字號最多可購買 4 張門票。為維護觀賞權益，請勿透過非官方管道大量購票。若發現異常訂購行為，主辦單位有權取消訂單。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Q2：支援哪些付款方式？</button></h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqTicketing">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li>信用卡（VISA、MasterCard、JCB）</li>
+                                    <li>LINE Pay 支付</li>
+                                    <li>街口支付</li>
+                                    <li>ATM 轉帳</li>
+                                    <li>超商代碼繳費（7-11、全家）</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Q3：門票售出後可以退票或換票嗎？</button></h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqTicketing">
+                            <div class="accordion-body">門票原則上售出後不接受退票或換票。但若因天災等不可抗力因素導致活動取消，將依退票辦法全額退款。詳細退票規定請參考購票須知頁面。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">Q4：早鳥票和一般票有什麼差別？</button></h3>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqTicketing">
+                            <div class="accordion-body">早鳥票享有優惠價格，與一般票享有相同的入場資格與權益。早鳥票售完後將恢復原價發售，建議儘早購買以享受最大折扣。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">Q5：團體票如何購買？</button></h3>
+                        <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqTicketing">
+                            <div class="accordion-body">50 人以上團體票請填寫聯絡我們頁面的表單，或撥打專線 0800-PULSE 與我們的團體服務專員聯繫。團體票享有專屬折扣與優先入場通道。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 入場相關 -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-door-open me-2"></i>入場相關</h2>
+                <div class="accordion" id="faqEntry">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">Q6：入場需要攜帶什麼證件？</button></h3>
+                        <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqEntry">
+                            <div class="accordion-body">請攜帶購票時使用的身份證件正本（身分證、護照、駕照或附照片的健保卡）。實名制入場，票券與證件需相符方能入場。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">Q7：幾點開始開放入場？</button></h3>
+                        <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqEntry">
+                            <div class="accordion-body">每日上午 13:00 開始開放入場，演出於 14:00 正式開始。建議提早到場，以享受完整的音樂節氛圍並避免排隊等候過久。VIP 票持有者可於 12:00 優先入場。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">Q8：可以攜帶相機入場嗎？</button></h3>
+                        <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqEntry">
+                            <div class="accordion-body">可攜帶小型相機（不含腳架）入場。專業攝影器材（含單眼相機搭配長鏡頭、錄影設備）需事先申請媒體證件。現場設有免費置物櫃供大件物品存放。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 交通與住宿 -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-car me-2"></i>交通與住宿</h2>
+                <div class="accordion" id="faqTransport">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">Q9：如何前往會場？</button></h3>
+                        <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqTransport">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li><strong>大眾運輸：</strong>搭乘捷運至最終站，轉乘免費接駁車直達會場</li>
+                                    <li><strong>自行開車：</strong>會場周邊設有多處停車場，平日停車費 100 元/小時</li>
+                                    <li><strong>公車：</strong>多條公車路線停靠會場附近站牌</li>
+                                </ul>
+                                詳細交通資訊請參閱場地資訊頁面。
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">Q10：會場附近有住宿嗎？</button></h3>
+                        <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqTransport">
+                            <div class="accordion-body">會場周邊 5 公里內有多家合作飯店，憑音樂節門票可享專屬折扣。我們也提供露營區，歡迎攜帶帳篷來體驗星空下的音樂節。詳細住宿資訊請洽場地資訊頁面。</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 安全與規定 -->
+            <div class="faq-category">
+                <h2 class="faq-category-title"><i class="fas fa-shield-alt me-2"></i>安全與規定</h2>
+                <div class="accordion" id="faqSafety">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">Q11：現場有醫療服務嗎？</button></h3>
+                        <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqSafety">
+                            <div class="accordion-body">會場內設置 3 個醫療站，配有專業醫護人員與急救設備。如有任何身体不适，請就近尋求醫護協助或聯絡任何穿制服的工作人員。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">Q12：禁止攜帶哪些物品入場？</button></h3>
+                        <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqSafety">
+                            <div class="accordion-body">
+                                <ul>
+                                    <li>外部食物與飲料（瓶裝水除外，限 500ml 以內）</li>
+                                    <li>專業攝影器材與錄影設備</li>
+                                    <li>利器、打火機、煙火等危險物品</li>
+                                    <li>大型三腳架、旗杆</li>
+                                    <li>酒精飲品</li>
+                                    <li>寵物（導盲犬除外）</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-col">
+                        <h5><span style="color:var(--purple-primary)">PULSE</span> FESTIVAL</h5>
+                        <p>台灣最具影響力的獨立音樂節，每年匯聚国内外頂尖音樂人，打造一場屬於音樂愛好者的年度盛宴。</p>
+                        <div class="social-icons mt-3">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-col">
+                        <h5>快速連結</h5>
+                        <ul>
+                            <li><a href="lineup.html">演出陣容</a></li>
+                            <li><a href="schedule.html">日程表</a></li>
+                            <li><a href="ticketing.html">購票須知</a></li>
+                            <li><a href="venue.html">場地資訊</a></li>
+                            <li><a href="blog.html">選物文章</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-col">
+                        <h5>支援服務</h5>
+                        <ul>
+                            <li><a href="faq.html">常見問題</a></li>
+                            <li><a href="contact.html">聯絡我們</a></li>
+                            <li><a href="#">隱私政策</a></li>
+                            <li><a href="#">使用條款</a></li>
+                            <li><a href="#">退票辦法</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-col">
+                        <h5>聯繫方式</h5>
+                        <p><i class="fas fa-envelope me-2" style="color:var(--purple-primary)"></i> hello@pulsefest.tw</p>
+                        <p><i class="fas fa-phone me-2" style="color:var(--purple-primary)"></i> 0800-PULSE</p>
+                        <p><i class="fas fa-map-marker-alt me-2" style="color:var(--purple-primary)"></i> 台北市大佳河濱公園</p>
+                        <p><i class="fas fa-clock me-2" style="color:var(--purple-primary)"></i> 週一至週五 9:00-18:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 PULSE FESTIVAL. All rights reserved. | Designed with <i class="fas fa-heart" style="color:var(--accent-pink)"></i> for Music Lovers</p>
+            </div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop" aria-label="回到頂部"><i class="fas fa-chevron-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Mobile Drawer
+        const menuToggle=document.getElementById('menuToggle'),mobileDrawer=document.getElementById('mobileDrawer'),drawerOverlay=document.getElementById('drawerOverlay'),drawerClose=document.getElementById('drawerClose');
+        function openDrawer(){mobileDrawer.classList.add('show');drawerOverlay.classList.add('show');document.body.style.overflow='hidden';}
+        function closeDrawer(){mobileDrawer.classList.remove('show');drawerOverlay.classList.remove('show');document.body.style.overflow='';}
+        menuToggle.addEventListener('click',openDrawer);drawerOverlay.addEventListener('click',closeDrawer);drawerClose.addEventListener('click',closeDrawer);
+        document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
+        // Navbar scroll
+        window.addEventListener('scroll',()=>{document.querySelector('.navbar').classList.toggle('scrolled',window.scrollY>50);});
+        // Back to Top
+        const btt=document.getElementById('backToTop');
+        window.addEventListener('scroll',()=>{btt.classList.toggle('show',window.scrollY>400);});
+        btt.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
+    </script>
+</body>
+</html>

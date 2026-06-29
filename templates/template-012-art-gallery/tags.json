@@ -1,0 +1,15 @@
+[
+  {"tag": "art-gallery", "label": "藝術藝廊"},
+  {"tag": "exhibition", "label": "展覽"},
+  {"tag": "museum", "label": "博物館"},
+  {"tag": "contemporary-art", "label": "當代藝術"},
+  {"tag": "artist", "label": "藝術家"},
+  {"tag": "culture", "label": "文化"},
+  {"tag": "design", "label": "設計"},
+  {"tag": "creative", "label": "創意"},
+  {"tag": "dark-theme", "label": "深色主題"},
+  {"tag": "gold-accent", "label": "金色點綴"},
+  {"tag": "bootstrap", "label": "Bootstrap"},
+  {"tag": "responsive", "label": "響應式"},
+  {"tag": "zh-tw", "label": "繁體中文"}
+]

@@ -1,0 +1,15 @@
+{
+  "id": "template-018",
+  "name": "Language School",
+  "industryCategory": "教育課程",
+  "industry": ["語言學校", "補習班", "教育培訓"],
+  "colors": ["淺色底", "藍黃色", "教育感"],
+  "backgroundMode": "light",
+  "features": ["課程展示", "線上報名", "師資介紹", "FAQ", "表單假送出", "強 SEO", "Organization Schema", "圖片豐富"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

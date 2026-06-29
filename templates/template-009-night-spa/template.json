@@ -1,0 +1,72 @@
+{
+  "template_id": "T009",
+  "name": "夜癒 SPA - Night Spa",
+  "version": "2.0.0",
+  "description": "Deep purple immersive night spa template with elegant, centered full-width layout and lavender/gold color scheme",
+  "design": {
+    "theme": "night-spa",
+    "style": "immersive, elegant, centered, full-width, luxurious",
+    "colors": {
+      "primary_bg": "#1a0f2e",
+      "secondary_bg": "#2d1b4e",
+      "deep_bg": "#0f0a1a",
+      "card_bg": "#2d1b4e",
+      "accent_purple": "#9b72cf",
+      "accent_gold": "#d4af37",
+      "cream_text": "#f5f0e8",
+      "lavender_text": "#e8dff5"
+    },
+    "fonts": {
+      "heading": "Noto Serif TC",
+      "body": "Noto Sans TC"
+    }
+  },
+  "brand": {
+    "name_zh": "夜癒 SPA",
+    "name_en": "Night Spa",
+    "cta": "預約療程",
+    "nav_items": ["首頁", "品牌故事", "療程項目", "空間環境", "顧客回饋", "預約體驗", "常見問題", "選物文章", "聯絡我們"]
+  },
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "booking-process.html",
+    "contact.html",
+    "blog.html",
+    "blog-detail.html"
+  ],
+  "tech_stack": {
+    "framework": "Bootstrap 5 CDN",
+    "icons": "Font Awesome 6 CDN",
+    "fonts": "Google Fonts (Noto Sans TC, Noto Serif TC)",
+    "custom_css": "assets/css/style.css, assets/css/responsive.css",
+    "custom_js": "assets/js/main.js"
+  },
+  "features": [
+    "Fixed header with scroll effect",
+    "Mobile drawer navigation (right side)",
+    "Full-screen centered Hero with parallax background",
+    "Horizontal immersive feature strip (non-card layout)",
+    "Alternating full-width image + text sections",
+    "Parallax divider sections with CSS backgrounds",
+    "Image-heavy service showcase cards",
+    "Statistics bar with counter animation",
+    "Masonry-style gallery with hover overlays",
+    "Quote-style testimonials with large typography",
+    "FAQ accordion",
+    "Booking form with validation",
+    "Process timeline",
+    "Blog grid",
+    "Contact form with map placeholder",
+    "Back-to-top button",
+    "Schema.org JSON-LD structured data",
+    "SEO meta tags (og:description included)",
+    "Fully responsive design"
+  ]
+}

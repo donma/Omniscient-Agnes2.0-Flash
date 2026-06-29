@@ -1,0 +1,14 @@
+{
+  "template_id": "template-016-flower-wedding",
+  "name": "Flower Wedding",
+  "name_zh": "花藝婚禮",
+  "category": "wedding_services",
+  "theme": "cream_floral",
+  "version": "1.0.0",
+  "colors": { "cream": "#fefae0", "brown": "#d4a373", "sage": "#ccd5ae", "beige": "#faedcd" },
+  "description": "An elegant wedding floral design website template with cream and warm brown tones",
+  "features": ["Fixed header", "Mobile drawer RIGHT", "Portfolio gallery", "Service plans", "Reviews", "FAQ", "Booking form", "Blog", "SEO optimized"],
+  "frameworks": ["Bootstrap 5 CDN", "Font Awesome 6 CDN"],
+  "fonts": ["Noto Sans TC"],
+  "pages": ["index.html", "about.html", "services.html", "service-detail.html", "portfolio.html", "reviews.html", "faq.html", "booking.html", "process.html", "blog.html", "blog-detail.html", "contact.html"]
+}

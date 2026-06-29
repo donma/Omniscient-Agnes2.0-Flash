@@ -1,0 +1,36 @@
+{
+  "template_id": "T007",
+  "name": "Blue Note 爵士",
+  "category": "jazz-club",
+  "version": "1.0.0",
+  "description": "黑金復古爵士俱樂部網站模板，帶有舞台燈光效果",
+  "colors": {
+    "primary": "#0a0a0a",
+    "accent": "#c9a84c",
+    "secondary": "#1a1a1a",
+    "text": "#e8d5a3"
+  },
+  "fonts": {
+    "heading": "Playfair Display",
+    "body": "Noto Sans TC"
+  },
+  "framework": "Bootstrap 5",
+  "icons": "Font Awesome 6",
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "process.html",
+    "blog.html",
+    "blog-detail.html",
+    "contact.html"
+  ],
+  "navigation": ["首頁", "演出日程", "音樂家", "酒單", "訂位", "常見問題", "選物文章", "聯絡我們"],
+  "logo": "Blue Note 爵士",
+  "cta": "立即訂位"
+}

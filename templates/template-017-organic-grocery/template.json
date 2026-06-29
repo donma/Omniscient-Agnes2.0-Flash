@@ -1,0 +1,14 @@
+{
+  "template_id": "template-017-organic-grocery",
+  "name": "Organic Grocery",
+  "name_zh": "有機生活超市",
+  "category": "retail_food",
+  "theme": "green_natural",
+  "version": "1.0.0",
+  "colors": { "light_green": "#f0f7f0", "green": "#2d6a4f", "sage": "#95d5b2", "cream": "#fefae0" },
+  "description": "A fresh, natural organic grocery website template with green and cream tones",
+  "features": ["Fixed header", "Mobile drawer RIGHT", "Product showcase", "Certification display", "Reviews", "FAQ", "Order notice", "Blog", "Store locations", "SEO optimized"],
+  "frameworks": ["Bootstrap 5 CDN", "Font Awesome 6 CDN"],
+  "fonts": ["Noto Sans TC"],
+  "pages": ["index.html", "about.html", "services.html", "service-detail.html", "portfolio.html", "reviews.html", "faq.html", "booking.html", "process.html", "blog.html", "blog-detail.html", "contact.html"]
+}

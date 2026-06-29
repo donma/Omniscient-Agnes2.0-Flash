@@ -1,0 +1,14 @@
+{
+  "id": "template-020",
+  "slug": "pet-clinic",
+  "name": "Pet Clinic",
+  "description": "適合寵物醫院的白綠溫暖專業醫療信任型網站。",
+  "industry": "寵物醫療",
+  "industryCategory": "寵物服務",
+  "colorTheme": "白綠溫暖",
+  "backgroundMode": "light",
+  "layoutType": "Split Trust 專業信任型",
+  "pageCount": 12,
+  "hasZip": false,
+  "generatedBy": "agnes-2.0-flash"
+}

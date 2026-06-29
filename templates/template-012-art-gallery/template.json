@@ -1,0 +1,44 @@
+{
+  "templateId": "T012",
+  "name": "Art Gallery",
+  "nameZh": "藝術藝廊",
+  "version": "1.0.0",
+  "description": "Deep gray art gallery website template with exhibition, artist profiles, portfolio and booking features.",
+  "descriptionZh": "深灰色調藝術藝廊網站模板，包含展覽、藝術家、作品集與預約參觀功能。",
+  "pages": [
+    "index.html", "about.html", "artists.html", "artist-detail.html",
+    "portfolio.html", "reviews.html", "faq.html", "booking.html",
+    "process.html", "blog.html", "blog-detail.html", "contact.html"
+  ],
+  "pageCount": 12,
+  "framework": "Bootstrap 5.3.3",
+  "icons": "Font Awesome 6.5.1",
+  "language": "zh-Hant-TW",
+  "theme": {
+    "primaryColor": "#C9A96E",
+    "secondaryColor": "#A8884D",
+    "backgroundColor": "#111111",
+    "fontFamily": "Noto Sans TC"
+  },
+  "features": [
+    "Fixed header navigation",
+    "Mobile drawer (right-side)",
+    "Exhibition showcase",
+    "Artist profiles",
+    "Portfolio grid",
+    "Booking form",
+    "Process timeline",
+    "Blog grid",
+    "Reviews/testimonials",
+    "FAQ accordion",
+    "Contact form",
+    "Back to top button",
+    "Schema.org JSON-LD",
+    "SEO meta tags",
+    "Scroll animations"
+  ],
+  "cssFiles": ["style.css", "responsive.css"],
+  "jsFiles": ["main.js"],
+  "createdAt": "2025-01-01",
+  "status": "completed"
+}

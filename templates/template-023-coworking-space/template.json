@@ -1,0 +1,14 @@
+{
+  "id": "template-023",
+  "slug": "coworking-space",
+  "name": "Coworking Space",
+  "description": "適合共筆空間的白灰現代開放空間 Bento 風格網站。",
+  "industry": "共筆空間",
+  "industryCategory": "空間生活",
+  "colorTheme": "白灰現代",
+  "backgroundMode": "light",
+  "layoutType": "Bento Grid 現代資訊版",
+  "pageCount": 12,
+  "hasZip": false,
+  "generatedBy": "agnes-2.0-flash"
+}

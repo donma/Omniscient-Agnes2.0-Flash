@@ -1,0 +1,36 @@
+{
+  "template_id": "T008",
+  "name": "PRESTIGE MOTORS",
+  "category": "automotive",
+  "version": "1.0.0",
+  "description": "黑銀豪華汽車經銷商網站模板，帶有流線型汽車攝影風格",
+  "colors": {
+    "primary": "#0d0d0d",
+    "accent": "#c0c0c0",
+    "secondary": "#ffffff",
+    "text": "#1a1a1a"
+  },
+  "fonts": {
+    "heading": "Playfair Display",
+    "body": "Noto Sans TC"
+  },
+  "framework": "Bootstrap 5",
+  "icons": "Font Awesome 6",
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "process.html",
+    "blog.html",
+    "blog-detail.html",
+    "contact.html"
+  ],
+  "navigation": ["首頁", "品牌故事", "車型系列", "預約試駕", "售後服務", "常見問題", "選物文章", "聯絡我們"],
+  "logo": "PRESTIGE MOTORS",
+  "cta": "預約試駕"
+}

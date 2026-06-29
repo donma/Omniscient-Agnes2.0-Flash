@@ -1,0 +1,402 @@
+/* ========================================
+   T013 Beauty Studio - Responsive Styles
+   Breakpoints: 1024px, 768px, 480px
+   ======================================== */
+
+/* === Tablet: 1024px === */
+@media (max-width: 1024px) {
+  .hero .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .hero-text p {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    height: 400px;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-section.reverse {
+    direction: ltr;
+  }
+
+  .service-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-info-panel {
+    position: static;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .testimonial-carousel {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-strip {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery-strip img:nth-child(4),
+  .gallery-strip img:nth-child(5) {
+    display: none;
+  }
+
+  .service-detail-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .reviews-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .rating-big {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+    padding-right: 0;
+    padding-bottom: 20px;
+  }
+
+  .featured-post {
+    grid-template-columns: 1fr;
+  }
+
+  .featured-post .fp-img {
+    min-height: 280px;
+  }
+
+  .flow-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .flow-step::after {
+    display: none;
+  }
+
+  .process-timeline::before {
+    left: 20px;
+  }
+
+  .timeline-step,
+  .timeline-step:nth-child(even) {
+    flex-direction: row !important;
+    padding-left: 50px;
+  }
+
+  .timeline-content {
+    width: 100%;
+  }
+
+  .timeline-dot {
+    left: 20px;
+  }
+
+  .nav-menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+/* === Mobile: 768px === */
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .page-hero h1 {
+    font-size: 2rem;
+  }
+
+  .about-image img {
+    height: 350px;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .service-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .testimonial-carousel {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-strip img:nth-child(3),
+  .gallery-strip img:nth-child(4),
+  .gallery-strip img:nth-child(5) {
+    display: none;
+  }
+
+  .cta-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .service-detail-hero img {
+    height: 280px;
+  }
+
+  .service-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-detail-content {
+    padding: 24px;
+  }
+
+  .blog-detail-content .bd-image img {
+    height: 250px;
+  }
+
+  .blog-detail-content .bd-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .flow-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .step-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-image img {
+    height: 350px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 100px;
+    padding-bottom: 60px;
+  }
+
+  .mobile-drawer {
+    width: 280px;
+    right: -300px;
+  }
+}
+
+/* === Small Mobile: 480px === */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-padding {
+    padding: 48px 0;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-text p {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-primary,
+  .btn-outline {
+    justify-content: center;
+  }
+
+  .hero-image img {
+    height: 280px;
+  }
+
+  .page-hero h1 {
+    font-size: 1.6rem;
+  }
+
+  .about-image img {
+    height: 250px;
+  }
+
+  .service-card .card-img {
+    height: 180px;
+  }
+
+  .portfolio-item .portfolio-img {
+    height: 220px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item .stat-number {
+    font-size: 2rem;
+  }
+
+  .booking-form-card {
+    padding: 24px;
+  }
+
+  .contact-form-card {
+    padding: 24px;
+  }
+
+  .reviews-summary {
+    padding: 24px;
+  }
+
+  .rating-big .score {
+    font-size: 3rem;
+  }
+
+  .cta-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .gallery-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-strip img {
+    height: 160px;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .time-slots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featured-post .fp-content {
+    padding: 24px;
+  }
+
+  .featured-post .fp-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .blog-detail-content .bd-header .bd-meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .ba-comparison .ba-side img {
+    height: 140px;
+  }
+
+  .service-detail-hero .detail-info h1 {
+    font-size: 1.5rem;
+  }
+
+  .detail-price {
+    font-size: 1.5rem;
+  }
+
+  .accordion-header {
+    padding: 16px 18px;
+    font-size: 0.92rem;
+  }
+
+  .accordion-body-inner {
+    padding: 0 18px 16px;
+    font-size: 0.9rem;
+  }
+}

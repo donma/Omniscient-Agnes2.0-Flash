@@ -1,0 +1,14 @@
+{
+  "id": "template-018",
+  "slug": "language-school",
+  "name": "Language School",
+  "description": "適合語言學校的明亮藍黃教育感方案導向網站。",
+  "industry": "語言學校",
+  "industryCategory": "教育課程",
+  "colorTheme": "明亮藍黃",
+  "backgroundMode": "light",
+  "layoutType": "Pricing-first 方案導向型",
+  "pageCount": 12,
+  "hasZip": false,
+  "generatedBy": "agnes-2.0-flash"
+}

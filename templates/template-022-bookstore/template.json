@@ -1,0 +1,14 @@
+{
+  "id": "template-022",
+  "slug": "bookstore",
+  "name": "Bookstore",
+  "description": "適合獨立書店的暖棕紙感閱讀知識中心型網站。",
+  "industry": "書店",
+  "industryCategory": "地方品牌",
+  "colorTheme": "暖棕紙感",
+  "backgroundMode": "light",
+  "layoutType": "Knowledge Hub 知識中心型",
+  "pageCount": 12,
+  "hasZip": false,
+  "generatedBy": "agnes-2.0-flash"
+}

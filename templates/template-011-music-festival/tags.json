@@ -1,0 +1,14 @@
+[
+  {"tag": "music-festival", "label": "音樂節"},
+  {"tag": "entertainment", "label": "娛樂"},
+  {"tag": "event", "label": "活動"},
+  {"tag": "ticketing", "label": "購票"},
+  {"tag": "concert", "label": "演唱會"},
+  {"tag": "live-music", "label": "現場音樂"},
+  {"tag": "festival", "label": "節慶"},
+  {"tag": "dark-theme", "label": "深色主題"},
+  {"tag": "purple", "label": "紫色系"},
+  {"tag": "bootstrap", "label": "Bootstrap"},
+  {"tag": "responsive", "label": "響應式"},
+  {"tag": "zh-tw", "label": "繁體中文"}
+]

@@ -1,0 +1,14 @@
+{
+  "id": "template-024",
+  "slug": "community-festival",
+  "name": "Community Festival",
+  "description": "適合社區活動節慶的明亮高彩節慶活動型網站。",
+  "industry": "社區活動",
+  "industryCategory": "活動組織",
+  "colorTheme": "明亮高彩",
+  "backgroundMode": "light",
+  "layoutType": "Event / Campaign 活動型",
+  "pageCount": 12,
+  "hasZip": false,
+  "generatedBy": "agnes-2.0-flash"
+}

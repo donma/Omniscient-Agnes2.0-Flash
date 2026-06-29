@@ -1,0 +1,43 @@
+{
+  "template_id": "template-014-family-clinic",
+  "name": "Family Clinic",
+  "name_zh": "康護診所",
+  "category": "healthcare",
+  "theme": "light_medical",
+  "version": "1.0.0",
+  "colors": {
+    "white": "#ffffff",
+    "light_blue": "#e3f2fd",
+    "primary_blue": "#1565c0",
+    "light_gray": "#f5f5f5"
+  },
+  "description": "A clean, professional family clinic website template with light blue and white medical theme",
+  "features": [
+    "Fixed header with mobile drawer navigation",
+    "Responsive design with Bootstrap 5",
+    "FAQ accordion component",
+    "Booking form with validation",
+    "Doctor team showcase",
+    "Patient review cards",
+    "Back-to-top button",
+    "Scroll animations",
+    "SEO optimized with Schema.org JSON-LD",
+    "12 complete pages"
+  ],
+  "frameworks": ["Bootstrap 5 CDN", "Font Awesome 6 CDN"],
+  "fonts": ["Noto Sans TC"],
+  "pages": [
+    "index.html - 首頁",
+    "about.html - 關於我們",
+    "services.html - 科室服務",
+    "service-detail.html - 科室詳情",
+    "portfolio.html - 醫師團隊",
+    "reviews.html - 患者回饋",
+    "faq.html - 常見問題",
+    "booking.html - 線上掛號",
+    "process.html - 就醫流程",
+    "blog.html - 選物文章",
+    "blog-detail.html - 文章詳情",
+    "contact.html - 聯絡我們"
+  ]
+}

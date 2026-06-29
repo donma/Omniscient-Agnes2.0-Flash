@@ -1,0 +1,2 @@
+@media(max-width:1024px){.g3,.tg,.bg{grid-template-columns:repeat(2,1fr)}.sr{grid-template-columns:repeat(2,1fr)}.fg2{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.nav{display:none}.ham{display:flex}.hero{grid-template-columns:1fr;padding-top:6rem}.g3,.tg,.bg{grid-template-columns:1fr}.fg2{grid-template-columns:1fr}.fr{grid-template-columns:1fr}.sec{padding:3rem 1.5rem}}

@@ -1,0 +1,274 @@
+/* ============================================
+   Blue Note 爵士 - Responsive Styles
+   Template: template-007-jazz-club
+   ============================================ */
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 720px;
+  }
+
+  .schedule-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .spatial-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 200px;
+  }
+
+  .spatial-gallery-item:nth-child(1) {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .logo {
+    font-size: 1.3rem;
+  }
+
+  .hero {
+    min-height: 80vh;
+    padding: 100px 15px 60px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-desc {
+    font-size: 0.95rem;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .section-header {
+    margin-bottom: 40px;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .page-hero {
+    padding: 140px 0 60px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-grid {
+    gap: 40px;
+  }
+
+  .brand-story-grid {
+    gap: 30px;
+  }
+
+  .brand-story-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .brand-values {
+    grid-template-columns: 1fr;
+  }
+
+  .process-timeline::before {
+    left: 20px;
+  }
+
+  .process-step {
+    gap: 15px;
+  }
+
+  .process-number {
+    width: 40px;
+    height: 40px;
+    font-size: 1rem;
+  }
+
+  .musician-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-banner {
+    padding: 60px 0;
+  }
+
+  .booking-form {
+    padding: 25px 15px;
+  }
+
+  .spatial-gallery {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 220px;
+  }
+
+  .spatial-gallery-item:nth-child(1) {
+    grid-column: span 1;
+  }
+
+  .mobile-drawer {
+    width: 280px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .hero-title {
+    font-size: 1.7rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .cta-btn,
+  .hero-buttons .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu-categories {
+    gap: 15px;
+  }
+
+  .menu-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .schedule-card {
+    padding: 20px;
+  }
+
+  .stats-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat-number {
+    font-size: 1.8rem;
+  }
+
+  .musician-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-card-body {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .page-hero-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* Landscape phones */
+@media (max-width: 768px) and (orientation: landscape) {
+  .hero {
+    min-height: auto;
+    padding: 120px 20px 60px;
+  }
+
+  .page-hero {
+    padding: 120px 0 50px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .fixed-header,
+  .back-to-top,
+  .hamburger,
+  .mobile-drawer,
+  .mobile-drawer-overlay {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .section {
+    padding: 30px 0;
+  }
+}

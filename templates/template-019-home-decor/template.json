@@ -1,0 +1,66 @@
+{
+  "templateName": "生活居 Lifestyle Living - Home Decor Template",
+  "templateId": "T019",
+  "version": "1.0.0",
+  "description": "A warm magazine/lifestyle template for home decor brands. Features editorial layouts, asymmetric grids, and an elegant natural aesthetic with Traditional Chinese navigation.",
+  "brand": "生活居 (Lifestyle Living)",
+  "designLanguage": "warm-magazine",
+  "theme": "home-decor",
+  "languages": ["zh-Hant"],
+  "framework": "Bootstrap 5.3.3",
+  "icons": "Font Awesome 6.5.1",
+  "fonts": ["Noto Sans TC"],
+  "pages": [
+    {
+      "filename": "index.html",
+      "name": "首頁",
+      "route": "/"
+    },
+    {
+      "filename": "about.html",
+      "name": "品牌故事",
+      "route": "/about.html"
+    },
+    {
+      "filename": "services.html",
+      "name": "商品系列",
+      "route": "/services.html"
+    },
+    {
+      "filename": "service-detail.html",
+      "name": "商品詳情",
+      "route": "/service-detail.html"
+    },
+    {
+      "filename": "portfolio.html",
+      "name": "空間靈感",
+      "route": "/portfolio.html"
+    },
+    {
+      "filename": "blog.html",
+      "name": "選物文章",
+      "route": "/blog.html"
+    }
+  ],
+  "colors": {
+    "warmWhite": "#fdf8f0",
+    "cream": "#f5efe6",
+    "terracotta": "#c47a5a",
+    "sageGreen": "#8a9a7b",
+    "warmBrown": "#6b5b4a"
+  },
+  "features": [
+    "Fixed header with responsive navigation",
+    "Mobile drawer sliding from right",
+    "Editorial hero section with asymmetric grid",
+    "Masonry product showcase",
+    "Portfolio gallery with filter buttons",
+    "Blog listing with featured article",
+    "Newsletter subscription form",
+    "Back-to-top button",
+    "Schema.org JSON-LD structured data",
+    "SEO meta tags with Open Graph",
+    "4-column footer grid",
+    "Fully responsive design"
+  ]
+}

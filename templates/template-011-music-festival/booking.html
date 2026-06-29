@@ -1,0 +1,231 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW" lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PULSE FESTIVAL 音樂節購票表單，選擇您的票種、日期與數量，立即完成購票流程。">
+    <meta name="keywords" content="PULSE FESTIVAL, 購票, 門票, 音樂節票券, 線上購票">
+    <meta name="author" content="PULSE FESTIVAL">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="立即購票 | PULSE FESTIVAL 音樂節">
+    <meta property="og:description" content="選擇票種與日期，完成您的音樂節之旅。">
+    <meta property="og:type" content="website">
+    <title>購票表單 | PULSE FESTIVAL 音樂節</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root { --purple-primary: #8B5CF6; --purple-dark: #6D28D9; --purple-deeper: #4C1D95; --black-bg: #0A0A0A; --dark-bg: #1A1A2E; --card-bg: #16162A; --text-light: #E5E5E5; --text-muted: #A0A0B0; --accent-pink: #EC4899; }
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: var(--black-bg); color: var(--text-light); }
+        a { color: var(--purple-primary); text-decoration: none; }
+        .navbar { background:rgba(10,10,10,0.95)!important;backdrop-filter:blur(15px);border-bottom:1px solid rgba(139,92,246,0.2);padding:.8rem 0; }
+        .navbar-brand { font-weight:900;font-size:1.5rem;letter-spacing:2px;color:#fff!important; }
+        .navbar-brand span { color:var(--purple-primary); }
+        .nav-link { color:var(--text-muted)!important;font-weight:500;padding:.5rem 1rem!important;transition:color .3s; }
+        .nav-link:hover,.nav-link.active { color:#fff!important; }
+        .btn-cta { background:linear-gradient(135deg,var(--purple-primary),var(--accent-pink));color:#fff;border:none;font-weight:700;padding:.65rem 2rem;border-radius:50px;transition:all .3s;box-shadow:0 4px 15px rgba(139,92,246,0.4); }
+        .btn-cta:hover { transform:translateY(-2px);box-shadow:0 6px 25px rgba(139,92,246,0.6);color:#fff; }
+        .mobile-toggle { display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer; }
+        .mobile-drawer { position:fixed;top:0;right:-100%;width:300px;height:100vh;background:var(--dark-bg);z-index:1050;transition:right .4s ease;padding:80px 30px 30px;overflow-y:auto; }
+        .mobile-drawer.show { right:0; }
+        .drawer-overlay { position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);z-index:1040;opacity:0;visibility:hidden;transition:all .3s; }
+        .drawer-overlay.show { opacity:1;visibility:visible; }
+        .drawer-close { position:absolute;top:20px;right:20px;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer; }
+        .mobile-drawer .nav-link { display:block;padding:1rem 0!important;font-size:1.1rem;border-bottom:1px solid rgba(255,255,255,0.05); }
+        .mobile-drawer .btn-cta { width:100%;margin-top:1.5rem;text-align:center; }
+        .page-header { background:linear-gradient(135deg,var(--dark-bg),var(--purple-deeper));padding:7rem 0 3rem;text-align:center; }
+        .page-header h1 { font-weight:900;font-size:3rem;letter-spacing:3px; }
+        .page-header p { font-size:1.1rem;color:var(--text-muted); }
+        /* Booking Form */
+        .booking-section { padding:4rem 0; }
+        .booking-card { background:var(--card-bg);border:1px solid rgba(139,92,246,0.2);border-radius:16px;padding:2.5rem;box-shadow:0 8px 32px rgba(0,0,0,0.3); }
+        .booking-card h3 { font-weight:700;color:#fff;margin-bottom:2rem; }
+        .booking-card h3::after { content:'';display:block;width:60px;height:3px;background:var(--purple-primary);margin-top:.5rem; }
+        .form-control,.form-select { background:rgba(255,255,255,0.05);border:1px solid rgba(139,92,246,0.2);color:#fff;border-radius:10px;padding:.8rem 1rem; }
+        .form-control:focus,.form-select:focus { border-color:var(--purple-primary);box-shadow:0 0 0 .2rem rgba(139,92,246,0.25);background:rgba(255,255,255,0.08);color:#fff; }
+        .form-select option { background:var(--dark-bg);color:#fff; }
+        .form-label { font-weight:600;color:var(--text-light);margin-bottom:.5rem; }
+        .form-label i { color:var(--purple-primary);margin-right:.5rem; }
+        .ticket-option { background:rgba(255,255,255,0.03);border:2px solid rgba(139,92,246,0.15);border-radius:12px;padding:1.5rem;cursor:pointer;transition:all .3s;margin-bottom:1rem; }
+        .ticket-option:hover,.ticket-option.selected { border-color:var(--purple-primary);background:rgba(139,92,246,0.1); }
+        .ticket-option input { display:none; }
+        .ticket-option .ticket-name { font-weight:700;font-size:1.2rem;color:#fff; }
+        .ticket-option .ticket-price { font-size:1.5rem;font-weight:900;color:var(--purple-primary);margin:.5rem 0; }
+        .ticket-option .ticket-desc { color:var(--text-muted);font-size:.9rem; }
+        .ticket-option .ticket-badge { display:inline-block;background:var(--accent-pink);color:#fff;padding:.2rem .8rem;border-radius:20px;font-size:.75rem;font-weight:700;margin-left:.5rem; }
+        .summary-box { background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:12px;padding:1.5rem; }
+        .summary-box h5 { font-weight:700;color:#fff;margin-bottom:1rem; }
+        .summary-row { display:flex;justify-content:space-between;padding:.5rem 0;color:var(--text-muted);border-bottom:1px solid rgba(255,255,255,0.05); }
+        .summary-total { font-size:1.3rem;font-weight:900;color:var(--purple-primary);border-top:2px solid rgba(139,92,246,0.3);padding-top:1rem;margin-top:.5rem; }
+        .site-footer { background:var(--dark-bg);border-top:1px solid rgba(139,92,246,0.15);padding:4rem 0 2rem; }
+        .footer-col h5 { font-weight:700;color:#fff;margin-bottom:1.5rem; }
+        .footer-col h5::after { content:'';display:block;width:40px;height:3px;background:var(--purple-primary);margin-top:.5rem;border-radius:2px; }
+        .footer-col p,.footer-col a { color:var(--text-muted);font-size:.95rem;line-height:2; }
+        .footer-col a:hover { color:var(--purple-primary);padding-left:5px;transition:all .3s; }
+        .footer-col ul { list-style:none;padding:0; }
+        .footer-col ul li { margin-bottom:.3rem; }
+        .social-icons a { display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(139,92,246,0.1);color:var(--purple-primary);margin-right:.5rem;transition:all .3s; }
+        .social-icons a:hover { background:var(--purple-primary);color:#fff;transform:translateY(-3px); }
+        .footer-bottom { border-top:1px solid rgba(255,255,255,0.05);margin-top:3rem;padding-top:1.5rem;text-align:center;color:var(--text-muted);font-size:.9rem; }
+        .back-to-top { position:fixed;bottom:30px;right:30px;width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--purple-primary),var(--accent-pink));color:#fff;border:none;font-size:1.2rem;cursor:pointer;opacity:0;visibility:hidden;transition:all .3s;z-index:1000; }
+        .back-to-top.show { opacity:1;visibility:visible; }
+        .back-to-top:hover { transform:translateY(-5px); }
+        @media(max-width:991px) { .mobile-toggle{display:block;} .navbar-collapse{display:none!important;} .page-header h1{font-size:2rem;} }
+        @media(max-width:767px) { .booking-card{padding:1.5rem;} .page-header h1{font-size:1.7rem;} }
+    </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"EventSeries","name":"PULSE FESTIVAL","url":""}</script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><span>PULSE</span> FESTIVAL</a>
+            <button class="mobile-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+            <div class="navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lineup.html">演出陣容</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">日程表</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ticketing.html">購票須知</a></li>
+                    <li class="nav-item"><a class="nav-link" href="venue.html">場地資訊</a></li>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">常見問題</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">選物文章</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">聯絡我們</a></li>
+                    <li class="nav-item ms-3"><a class="btn btn-cta" href="ticketing.html">立即購票</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="mobile-drawer" id="mobileDrawer">
+        <button class="drawer-close" id="drawerClose"><i class="fas fa-times"></i></button>
+        <a class="nav-link" href="index.html">首頁</a>
+        <a class="nav-link" href="lineup.html">演出陣容</a>
+        <a class="nav-link" href="schedule.html">日程表</a>
+        <a class="nav-link" href="ticketing.html">購票須知</a>
+        <a class="nav-link" href="venue.html">場地資訊</a>
+        <a class="nav-link" href="faq.html">常見問題</a>
+        <a class="nav-link" href="blog.html">選物文章</a>
+        <a class="nav-link" href="contact.html">聯絡我們</a>
+        <a class="btn btn-cta" href="ticketing.html">立即購票</a>
+    </div>
+    <section class="page-header">
+        <div class="container"><h1><i class="fas fa-shopping-cart me-2"></i>購票表單</h1><p>選擇您的票種與日期，開始音樂節之旅</p></div>
+    </section>
+    <section class="booking-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="booking-card">
+                        <h3><i class="fas fa-ticket-alt me-2" style="color:var(--purple-primary)"></i>選擇票種</h3>
+                        <div class="ticket-option selected" onclick="selectTicket(this,'general','一般三日票','NT$ 3,680')">
+                            <input type="radio" name="ticket" value="general" checked>
+                            <div class="ticket-name">一般三日票 <span class="ticket-badge">熱銷</span></div>
+                            <div class="ticket-price">NT$ 3,680</div>
+                            <div class="ticket-desc">三天完整通行權，包含所有舞台與活動區域</div>
+                        </div>
+                        <div class="ticket-option" onclick="selectTicket(this,'vip','VIP三日票','NT$ 7,880')">
+                            <input type="radio" name="ticket" value="vip">
+                            <div class="ticket-name">VIP 三日票</div>
+                            <div class="ticket-price">NT$ 7,880</div>
+                            <div class="ticket-desc">專屬觀演區、免費飲品的 VIP 休息室、優先入場權</div>
+                        </div>
+                        <div class="ticket-option" onclick="selectTicket(this,'single','单日票','NT$ 1,580')">
+                            <input type="radio" name="ticket" value="single">
+                            <div class="ticket-name">单日票</div>
+                            <div class="ticket-price">NT$ 1,580 <small style="color:var(--text-muted)">/ 日</small></div>
+                            <div class="ticket-desc">單一日期入場權，可自由選擇想參加的日期</div>
+                        </div>
+                        <hr style="border-color:rgba(139,92,246,0.2)">
+                        <h3 style="margin-top:2rem"><i class="fas fa-user me-2" style="color:var(--purple-primary)"></i>個人資料</h3>
+                        <form id="bookingForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="fas fa-user"></i>姓名</label>
+                                    <input type="text" class="form-control" placeholder="請輸入您的姓名" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="fas fa-id-card"></i>身份證字號</label>
+                                    <input type="text" class="form-control" placeholder="購票實名制必填" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="fas fa-envelope"></i>Email</label>
+                                    <input type="email" class="form-control" placeholder="電子票券將寄至信箱" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="fas fa-phone"></i>手機號碼</label>
+                                    <input type="tel" class="form-control" placeholder="09xx-xxx-xxx" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="fas fa-calendar"></i>選擇日期</label>
+                                    <select class="form-select" id="dateSelect">
+                                        <option value="">請選擇日期</option>
+                                        <option value="day1">Day 1 - 8/15 (五)</option>
+                                        <option value="day2">Day 2 - 8/16 (六)</option>
+                                        <option value="day3">Day 3 - 8/17 (日)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label"><i class="fas fa-hashtag"></i>購票數量</label>
+                                    <select class="form-select" id="qtySelect">
+                                        <option value="1">1 張</option>
+                                        <option value="2">2 張</option>
+                                        <option value="3">3 張</option>
+                                        <option value="4">4 張</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label"><i class="fas fa-comment"></i>特殊需求</label>
+                                    <textarea class="form-control" rows="3" placeholder="如需無障礙席位或其他特殊需求，請在此說明"></textarea>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="booking-card">
+                        <h3><i class="fas fa-receipt me-2" style="color:var(--purple-primary)"></i>訂單摘要</h3>
+                        <div class="summary-box">
+                            <div class="summary-row"><span>票種</span><span id="summaryTicket">一般三日票</span></div>
+                            <div class="summary-row"><span>單價</span><span id="summaryPrice">NT$ 3,680</span></div>
+                            <div class="summary-row"><span>數量</span><span id="summaryQty">1</span></div>
+                            <div class="summary-row"><span>服務費 (3%)</span><span id="summaryFee">NT$ 110</span></div>
+                            <div class="summary-row summary-total"><span>總計</span><span id="summaryTotal">NT$ 3,790</span></div>
+                        </div>
+                        <div class="alert alert-dark mt-3" style="background:rgba(139,92,246,0.08);border-color:rgba(139,92,246,0.2);color:var(--text-muted);font-size:.9rem;">
+                            <i class="fas fa-info-circle me-2" style="color:var(--purple-primary)"></i>完成訂購後，電子票券將寄送至您填寫的 Email
+                        </div>
+                        <button type="button" class="btn btn-cta w-100 mt-3 py-3" style="font-size:1.1rem;" onclick="alert('感謝您的訂購！此為範例表單。')">
+                            <i class="fas fa-lock me-2"></i>確認並前往付款
+                        </button>
+                        <p class="text-center mt-3" style="color:var(--text-muted);font-size:.85rem;"><i class="fas fa-shield-alt me-1" style="color:var(--purple-primary)"></i>安全加密傳輸，保護您的個資</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4"><div class="footer-col"><h5><span style="color:var(--purple-primary)">PULSE</span> FESTIVAL</h5><p>台灣最具影響力的獨立音樂節。</p><div class="social-icons mt-3"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div></div>
+                <div class="col-lg-3 col-md-6 mb-4"><div class="footer-col"><h5>快速連結</h5><ul><li><a href="lineup.html">演出陣容</a></li><li><a href="schedule.html">日程表</a></li><li><a href="ticketing.html">購票須知</a></li><li><a href="venue.html">場地資訊</a></li><li><a href="blog.html">選物文章</a></li></ul></div></div>
+                <div class="col-lg-3 col-md-6 mb-4"><div class="footer-col"><h5>支援服務</h5><ul><li><a href="faq.html">常見問題</a></li><li><a href="contact.html">聯絡我們</a></li><li><a href="#">隱私政策</a></li><li><a href="#">使用條款</a></li></ul></div></div>
+                <div class="col-lg-3 col-md-6 mb-4"><div class="footer-col"><h5>聯繫方式</h5><p><i class="fas fa-envelope me-2" style="color:var(--purple-primary)"></i> hello@pulsefest.tw</p><p><i class="fas fa-phone me-2" style="color:var(--purple-primary)"></i> 0800-PULSE</p></div></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 PULSE FESTIVAL. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const menuToggle=document.getElementById('menuToggle'),mobileDrawer=document.getElementById('mobileDrawer'),drawerOverlay=document.getElementById('drawerOverlay'),drawerClose=document.getElementById('drawerClose');
+        menuToggle.addEventListener('click',()=>{mobileDrawer.classList.add('show');drawerOverlay.classList.add('show');document.body.style.overflow='hidden';});
+        drawerOverlay.addEventListener('click',()=>{mobileDrawer.classList.remove('show');drawerOverlay.classList.remove('show');document.body.style.overflow='';});
+        drawerClose.addEventListener('click',()=>{mobileDrawer.classList.remove('show');drawerOverlay.classList.remove('show');document.body.style.overflow='';});
+        window.addEventListener('scroll',()=>{document.querySelector('.navbar').classList.toggle('scrolled',window.scrollY>50);});
+        const btt=document.getElementById('backToTop');window.addEventListener('scroll',()=>{btt.classList.toggle('show',window.scrollY>400);});btt.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
+        function selectTicket(el,name,price){document.querySelectorAll('.ticket-option').forEach(t=>t.classList.remove('selected'));el.classList.add('selected');el.querySelector('input').checked=true;document.getElementById('summaryTicket').textContent=name;document.getElementById('summaryPrice').textContent=price;updateTotal();}
+        document.getElementById('qtySelect').addEventListener('change',updateTotal);
+        function updateTotal(){const price=parseInt(document.getElementById('summaryPrice').textContent.replace(/[^0-9]/g,''))||0;const qty=parseInt(document.getElementById('qtySelect').value)||1;const fee=Math.round(price*qty*0.03);document.getElementById('summaryQty').textContent=qty;document.getElementById('summaryFee').textContent='NT$ '+fee.toLocaleString();document.getElementById('summaryTotal').textContent='NT$ '+(price*qty+fee).toLocaleString();}
+    </script>
+</body>
+</html>

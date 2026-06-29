@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>全職設計視角 - 24套作品級網站樣板庫</title>
+  <meta name="description" content="全職設計視角是一套完整網站樣板展示系統，提供24套風格各異、每套12頁的完整網站樣板。">
+  <link rel="canonical" href="">
+  <meta property="og:title" content="全職設計視角 - 24套作品級網站樣板庫">
+  <meta property="og:description" content="不是下載一個首頁，而是下載一整套可交付客戶的完整網站。">
+  <meta property="og:image" content="assets/img/previews/template-001.jpg">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="assets/css/gallery.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="gallery-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">全職設計視角</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="active">首頁</a></li>
+          <li><a href="#templates">瀏覽樣板</a></li>
+          <li><a href="#" data-filter-cat="餐飲甜點">餐飲甜點</a></li>
+          <li><a href="#" data-filter-cat="科技商務">科技商務</a></li>
+          <li><a href="#" data-filter-cat="美容健康">美容健康</a></li>
+          <li><a href="#" data-filter-cat="創意設計">創意設計</a></li>
+          <li><a href="README.md" target="_blank">使用說明</a></li>
+          <li><a href="#footer">關於我們</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburgerBtn">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="gallery-hero">
+    <h1>不是下載一個首頁<br>而是下載一整套完整網站</h1>
+    <p>24 套風格迥異的作品級網站樣板，每套包含 12 個完整頁面，可直接交付客戶使用。</p>
+    <div class="stats-bar">
+      <div class="stat-item">
+        <div class="stat-number" id="statTotal">24</div>
+        <div class="stat-label">套樣板</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" id="statDark">12</div>
+        <div class="stat-label">深色底</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" id="statLight">12</div>
+        <div class="stat-label">淺色底</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" id="statPages">288</div>
+        <div class="stat-label">總頁面數</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="filter-section" id="templates">
+    <div class="search-bar">
+      <div class="search-input-wrap">
+        <input type="text" id="searchInput" placeholder="搜尋樣板名稱、產業...">
+      </div>
+      <div class="view-toggle">
+        <button class="view-btn active" data-view="grid"><i class="fas fa-th"></i></button>
+        <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+      </div>
+    </div>
+    <div class="filters-row">
+      <button class="filter-btn active" data-filter="all">全部</button>
+      <button class="filter-btn" data-filter="dark">深色底</button>
+      <button class="filter-btn" data-filter="light">淺色底</button>
+      <button class="filter-btn" data-filter="餐飲甜點">餐飲甜點</button>
+      <button class="filter-btn" data-filter="美容健康">美容健康</button>
+      <button class="filter-btn" data-filter="美妝美業">美妝美業</button>
+      <button class="filter-btn" data-filter="零售商品">零售商品</button>
+      <button class="filter-btn" data-filter="科技商務">科技商務</button>
+      <button class="filter-btn" data-filter="教育課程">教育課程</button>
+      <button class="filter-btn" data-filter="創意設計">創意設計</button>
+      <button class="filter-btn" data-filter="空間生活">空間生活</button>
+      <button class="filter-btn" data-filter="地方品牌">地方品牌</button>
+      <button class="filter-btn" data-filter="活動組織">活動組織</button>
+      <button class="filter-btn" data-filter="寵物服務">寵物服務</button>
+    </div>
+  </section>
+
+  <!-- Template Grid -->
+  <section class="template-grid-section">
+    <aside class="sidebar">
+      <div class="sidebar-filter">
+        <h3>產業分類</h3>
+        <label><input type="checkbox" value="餐飲甜點" class="ind-filter"> 餐飲甜點</label>
+        <label><input type="checkbox" value="美容健康" class="ind-filter"> 美容健康</label>
+        <label><input type="checkbox" value="美妝美業" class="ind-filter"> 美妝美業</label>
+        <label><input type="checkbox" value="零售商品" class="ind-filter"> 零售商品</label>
+        <label><input type="checkbox" value="科技商務" class="ind-filter"> 科技商務</label>
+        <label><input type="checkbox" value="教育課程" class="ind-filter"> 教育課程</label>
+        <label><input type="checkbox" value="創意設計" class="ind-filter"> 創意設計</label>
+        <label><input type="checkbox" value="空間生活" class="ind-filter"> 空間生活</label>
+        <label><input type="checkbox" value="地方品牌" class="ind-filter"> 地方品牌</label>
+        <label><input type="checkbox" value="活動組織" class="ind-filter"> 活動組織</label>
+        <label><input type="checkbox" value="寵物服務" class="ind-filter"> 寵物服務</label>
+      </div>
+      <div class="sidebar-filter">
+        <h3>背景模式</h3>
+        <label><input type="checkbox" value="dark" class="mode-filter"> 深色底</label>
+        <label><input type="checkbox" value="light" class="mode-filter"> 淺色底</label>
+      </div>
+    </aside>
+
+    <div class="grid-container">
+      <div class="template-grid" id="templateGrid"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="gallery-footer" id="footer">
+    <div class="footer-inner">
+      <p><strong>全職設計視角</strong> - 24套作品級網站樣板庫</p>
+      <p>每套包含 12 個完整頁面，共 288 頁</p>
+      <p>生成模型：agnes-2.0-flash | 純前端靜態網站 | 可直接開啟瀏覽</p>
+      <p style="margin-top: 1rem; font-size: 0.75rem;">圖片來源僅供設計示意，正式交付前請替換為授權圖片。</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

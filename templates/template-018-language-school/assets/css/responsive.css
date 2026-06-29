@@ -1,0 +1,17 @@
+@media (max-width: 1024px) {
+  .course-grid, .testimonial-grid, .blog-grid { grid-template-columns: repeat(2, 1fr); }
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  .main-nav { display: none; }
+  .hamburger { display: flex; }
+  .hero-edu { grid-template-columns: 1fr; padding-top: 6rem; min-height: auto; }
+  .hero-edu h1 { font-size: 2rem; }
+  .course-grid, .testimonial-grid, .blog-grid { grid-template-columns: 1fr; }
+  .stats-row { grid-template-columns: 1fr 1fr; padding: 2rem 1rem; }
+  .stat-num { font-size: 2rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .section-edu { padding: 3rem 1.5rem; }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "template-013",
+  "name": "Beauty Studio",
+  "industryCategory": "美妝美業",
+  "industry": ["美容工作室", "美妝品牌", "SPA 中心"],
+  "colors": ["淺色底", "奶茶色", "玫瑰金"],
+  "backgroundMode": "light",
+  "features": [
+    "服務項目展示", "預約訂位", "前後對比", "地圖區塊",
+    "LINE 連結", "FAQ", "表單假送出", "強 SEO",
+    "LocalBusiness Schema", "圖片豐富"
+  ],
+  "layout": ["左右分割 Split Layout", "美容形象站", "預約導向"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

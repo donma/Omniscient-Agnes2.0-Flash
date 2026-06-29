@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>樣板詳情 - 全職設計視角</title>
+  <meta name="description" content="網站樣板詳細資訊頁面">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="assets/css/gallery.css" rel="stylesheet">
+  <style>
+    .detail-hero { padding: 3rem 2rem; text-align: center; }
+    .detail-hero img { max-width: 100%; border-radius: 12px; margin-bottom: 2rem; }
+    .detail-section { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    .detail-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
+    .detail-info-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; }
+    .detail-info-card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 1rem; }
+    .page-list { list-style: none; padding: 0; }
+    .page-list li { padding: 0.6rem 0; border-bottom: 1px solid var(--border-color); color: var(--text-secondary); font-size: 0.9rem; display: flex; align-items: center; gap: 0.5rem; }
+    .page-list li i { color: var(--primary); font-size: 0.8rem; }
+    .back-link { color: var(--primary); text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; margin-bottom: 2rem; }
+    .back-link:hover { color: var(--primary-hover); }
+    @media (max-width: 768px) { .detail-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="gallery-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">全職設計視角</a>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="index.html#templates">瀏覽樣板</a></li>
+          <li><a href="README.md" target="_blank">使用說明</a></li>
+        </ul>
+      </nav>
+      <div class="hamburger" id="hamburgerBtn">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="detail-hero">
+    <div class="detail-section" style="padding-top: 0;">
+      <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> 返回樣板列表</a>
+      <div class="detail-grid" id="detailContent">
+        <div>
+          <img id="detailPreview" src="" alt="樣板預覽圖" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 500%22><rect fill=%22%23141414%22 width=%22800%22 height=%22500%22/><text fill=%22%23c9a84c%22 font-size=%2224%22 x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 dy=%22.3em%22>載中...</text></svg>'">
+          <div class="detail-info-card" style="margin-top: 1.5rem;">
+            <h3>樣板描述</h3>
+            <p id="detailDesc" style="color: var(--text-secondary); line-height: 1.8;"></p>
+          </div>
+          <div class="detail-info-card">
+            <h3>12 頁頁面清單</h3>
+            <ul class="page-list" id="pageList"></ul>
+          </div>
+          <div class="detail-info-card">
+            <h3>SEO 結構說明</h3>
+            <p id="detailSeo" style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8;"></p>
+          </div>
+        </div>
+        <div>
+          <div class="detail-info-card">
+            <h3>基本資訊</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;"><strong style="color: var(--text-primary);">樣板編號：</strong><span id="detailId"></span></p>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem;"><strong style="color: var(--text-primary);">樣板名稱：</strong><span id="detailName"></span></p>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem;"><strong style="color: var(--text-primary);">產業分類：</strong><span id="detailIndustry"></span></p>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem;"><strong style="color: var(--text-primary);">色系：</strong><span id="detailColor"></span></p>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem;"><strong style="color: var(--text-primary);">背景模式：</strong><span id="detailMode"></span></p>
+            <p style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.5rem;"><strong style="color: var(--text-primary);">版型類型：</strong><span id="detailLayout"></span></p>
+          </div>
+          <div class="detail-info-card">
+            <h3>功能標籤</h3>
+            <div id="detailTags" class="card-meta" style="flex-wrap: wrap;"></div>
+          </div>
+          <div class="detail-info-card">
+            <h3>適用產業</h3>
+            <p id="detail适用" style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.8;"></p>
+          </div>
+          <div class="detail-info-card">
+            <h3>圖片來源注意事項</h3>
+            <p style="color: var(--text-secondary); font-size: 0.8rem; line-height: 1.8;">本樣板圖片僅作為設計示意。正式交付客戶前，請替換為客戶自有圖片或已授權圖片。</p>
+          </div>
+          <div class="detail-info-card">
+            <h3>操作</h3>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+              <a id="detailPreviewBtn" href="" target="_blank" class="btn-preview">預覽網站</a>
+              <a id="detailPromptBtn" href="" target="_blank" class="btn-detail">查看 Prompt</a>
+              <span class="btn-disabled">ZIP 待打包</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="gallery-footer">
+    <div class="footer-inner">
+      <p><strong>全職設計視角</strong> - 24套作品級網站樣板庫</p>
+      <p>生成模型：agnes-2.0-flash</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const params = new URLSearchParams(window.location.search);
+      const templateId = params.get('id');
+
+      let templates = [];
+      if (typeof TEMPLATES_DATA !== 'undefined') {
+        templates = TEMPLATES_DATA;
+      }
+
+      const t = templates.find(x => x.id === templateId);
+      if (!t) {
+        document.getElementById('detailContent').innerHTML = '<div class="detail-info-card"><h3>找不到樣板</h3><p style="color: var(--text-secondary);">請返回首頁選擇其他樣板。</p></div>';
+        return;
+      }
+
+      document.getElementById('detailPreview').src = t.previewImage || 'assets/img/previews/' + t.id + '.jpg';
+      document.getElementById('detailPreview').alt = t.name + ' 預覽圖';
+      document.getElementById('detailDesc').textContent = t.description || '';
+      document.getElementById('detailId').textContent = t.id.toUpperCase();
+      document.getElementById('detailName').textContent = t.name;
+      document.getElementById('detailIndustry').textContent = (t.industryCategory || '') + ' / ' + (t.industry || '');
+      document.getElementById('detailColor').textContent = t.colorTheme || '';
+      document.getElementById('detailMode').textContent = t.backgroundMode === 'dark' ? '深色底' : '淺色底';
+      document.getElementById('detailLayout').textContent = t.layoutType || '';
+      document.getElementById('detail适用').textContent = t.description || '';
+
+      const seoText = '每個頁面包含：title、meta description、canonical、Open Graph 標籤、語意化 HTML5、H1 單一原則、圖片 alt 屬性。Schema.org 結構化資料 placeholder（LocalBusiness / Organization / Article）。';
+      document.getElementById('detailSeo').textContent = seoText;
+
+      const tags = t.tags || [];
+      document.getElementById('detailTags').innerHTML = tags.map(tag => '<span class="card-tag">' + tag + '</span>').join('');
+
+      const pages = ['首頁 (index.html)', '關於我們 (about.html)', '服務項目 (services.html)', '服務詳情 (service-detail.html)', '作品案例 (portfolio.html)', '顧客評論 (reviews.html)', '常見問題 (faq.html)', '預約訂位 (booking.html)', '服務流程 (process.html)', '選物文章 (blog.html)', '文章詳情 (blog-detail.html)', '聯絡我們 (contact.html)'];
+      document.getElementById('pageList').innerHTML = pages.map(p => '<li><i class="fas fa-file-alt"></i> ' + p + '</li>').join('');
+
+      document.getElementById('detailPreviewBtn').href = t.demoUrl || '#';
+      document.getElementById('detailPromptBtn').href = t.promptUrl || '#';
+
+      document.title = t.name + ' - 全職設計視角';
+    });
+  </script>
+  <script src="assets/js/data.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "template_id": "template-015-brunch-cafe",
+  "name": "Brunch Cafe",
+  "name_zh": "早午餐咖啡廳",
+  "category": "food_beverage",
+  "theme": "cream_warm",
+  "version": "1.0.0",
+  "colors": { "cream": "#fff8e7", "orange": "#f4a261", "dark": "#264653", "yellow": "#e9c46a" },
+  "description": "A warm, inviting brunch cafe website template with cream and orange tones",
+  "features": ["Fixed header with mobile drawer", "Responsive design", "Menu showcase", "Reservation form", "Space gallery", "Customer reviews", "FAQ accordion", "Blog section", "SEO optimized"],
+  "frameworks": ["Bootstrap 5 CDN", "Font Awesome 6 CDN"],
+  "fonts": ["Noto Sans TC"],
+  "pages": ["index.html", "about.html", "services.html", "service-detail.html", "portfolio.html", "reviews.html", "faq.html", "booking.html", "process.html", "blog.html", "blog-detail.html", "contact.html"]
+}

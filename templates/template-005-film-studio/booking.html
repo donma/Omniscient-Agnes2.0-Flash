@@ -1,0 +1,216 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>預約諮詢 | BLACKFRAME 影視 - 專案諮詢表單</title>
+  <meta name="description" content="BLACKFRAME 影視專案諮詢表單。告訴我們您的專案需求，我們將盡快與您聯繫。">
+  <meta property="og:title" content="預約諮詢 | BLACKFRAME 影視">
+  <meta property="og:description" content="BLACKFRAME 影視專案諮詢表單。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://blackframe.example.com/booking.html">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BLACKFRAME 影視","url":""}</script>
+</head>
+<body>
+  <nav class="navbar-custom fixed-top">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <a class="navbar-brand-custom" href="index.html">BLACKFRAME <span>影視</span></a>
+        <div class="d-none d-lg-flex align-items-center gap-1">
+          <a class="nav-link-custom" href="index.html">首頁</a>
+          <a class="nav-link-custom" href="portfolio.html">作品集</a>
+          <a class="nav-link-custom" href="services.html">服務項目</a>
+          <a class="nav-link-custom" href="about.html">團隊介紹</a>
+          <a class="nav-link-custom" href="faq.html">常見問題</a>
+          <a class="nav-link-custom active" href="booking.html">預約諮詢</a>
+          <a class="nav-link-custom" href="blog.html">選物文章</a>
+          <a class="nav-link-custom" href="contact.html">聯絡我們</a>
+          <a class="btn btn-accent ms-3" href="booking.html">專案諮詢</a>
+        </div>
+        
+
+  <section class="page-hero" style="background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url('https://images.unsplash.com/photo-1579965342575-16428a7c8881?w=1400&q=80');background-size:cover;background-position:center;">
+    <div class="container">
+      <h1>預約<span style="color:#d4af37;">諮詢</span></h1>
+      <p class="breadcrumb-custom"><a href="index.html">首頁</a> / 預約諮詢</p>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-7">
+          <h2 style="font-weight:700;margin-bottom:10px;letter-spacing:2px;">專案諮詢<span style="color:#d4af37;">表單</span></h2>
+          <p style="color:#888;margin-bottom:30px;">填寫以下資訊，我們的專案經理會在 48 小時內與您聯繫，安排一次免費的專案諮詢會議。</p>
+          <form class="booking-form">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">公司 / 個人名稱 *</label>
+                <input type="text" class="form-control" placeholder="您的公司或個人名稱" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">聯絡人姓名 *</label>
+                <input type="text" class="form-control" placeholder="負責人姓名" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email *</label>
+                <input type="email" class="form-control" placeholder="your@email.com" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">聯絡電話 *</label>
+                <input type="tel" class="form-control" placeholder="(02) 1234-5678" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">專案類型 *</label>
+                <select class="form-select" required>
+                  <option value="">請選擇專案類型</option>
+                  <option>商業廣告</option>
+                  <option>音樂錄影帶</option>
+                  <option>紀錄片</option>
+                  <option>影視劇</option>
+                  <option>活動錄影</option>
+                  <option>其他</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">預估預算 *</label>
+                <select class="form-select" required>
+                  <option value="">請選擇預算範圍</option>
+                  <option>NT$ 50,000 以下</option>
+                  <option>NT$ 50,000 - 100,000</option>
+                  <option>NT$ 100,000 - 300,000</option>
+                  <option>NT$ 300,000 - 500,000</option>
+                  <option>NT$ 500,000 - 1,000,000</option>
+                  <option>NT$ 1,000,000 以上</option>
+                  <option>尚待評估</option>
+                </select>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">期望拍攝日期</label>
+                <input type="date" class="form-control">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">預計成片長度</label>
+                <select class="form-select">
+                  <option value="">請選擇</option>
+                  <option>15 秒以內</option>
+                  <option>15-30 秒</option>
+                  <option>30-60 秒</option>
+                  <option>1-3 分鐘</option>
+                  <option>3-10 分鐘</option>
+                  <option>10 分鐘以上</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">專案描述 *</label>
+                <textarea class="form-control" rows="5" placeholder="請描述您的專案想法、目標受眾、期望風格等資訊..." required></textarea>
+              </div>
+              <div class="col-12">
+                <label class="form-label">參考作品連結</label>
+                <input type="url" class="form-control" placeholder="如有參考作品或 moodboard 請提供連結">
+              </div>
+              <div class="col-12 mt-3">
+                <button type="submit" class="btn btn-accent btn-lg w-100" style="letter-spacing:3px;"><i class="fas fa-paper-plane me-2"></i>送出諮詢申請</button>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="col-lg-5">
+          <div class="sidebar-box">
+            <h5><i class="fas fa-gift" style="color:#d4af37;margin-right:8px;"></i>免費諮詢包含</h5>
+            <ul>
+              <li><i class="fas fa-comments"></i> 30 分鐘專案需求溝通</li>
+              <li><i class="fas fa-lightbulb"></i> 創意方向建議與概念發想</li>
+              <li><i class="fas fa-file-invoice-dollar"></i> 詳細專案報價單</li>
+              <li><i class="fas fa-calendar-check"></i> 製作時程規劃建議</li>
+              <li><i class="fas fa-users"></i> 專屬專案經理配對</li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h5><i class="fas fa-info-circle" style="color:#d4af37;margin-right:8px;"></i>諮詢流程</h5>
+            <ul>
+              <li><i class="fas fa-check"></i> 提交諮詢表單</li>
+              <li><i class="fas fa-check"></i> 48 小時內確認聯絡</li>
+              <li><i class="fas fa-check"></i> 安排諮詢會議（線上或來工作室）</li>
+              <li><i class="fas fa-check"></i> 提供報價與時程規劃</li>
+              <li><i class="fas fa-check"></i> 簽約後進入製作階段</li>
+            </ul>
+          </div>
+          <div class="sidebar-box" style="text-align:center;border-color:#d4af37;">
+            <i class="fas fa-phone" style="font-size:2rem;color:#d4af37;"></i>
+            <h5 class="mt-2">需要立即諮詢？</h5>
+            <p style="color:#888;font-size:0.85rem;">直接撥打專案專線</p>
+            <p style="font-size:1.5rem;font-weight:900;color:#fff;letter-spacing:2px;">(02) 2725-1234</p>
+            <p style="color:#888;font-size:0.8rem;">服務時間：週一至週五 10:00-19:00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="footer-brand">BLACKFRAME 影視</div>
+          <p class="footer-text">專業影視製作團隊，以電影級的標準打造每一個影像作品。</p>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-vimeo-v"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">服務</h6>
+          <ul class="footer-links"><li><a href="services.html">商業廣告</a></li><li><a href="services.html">音樂錄影帶</a></li><li><a href="services.html">紀錄片</a></li><li><a href="services.html">影視劇</a></li></ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h6 class="footer-heading">工作室</h6>
+          <ul class="footer-links"><li><a href="about.html">關於我們</a></li><li><a href="portfolio.html">作品集</a></li><li><a href="reviews.html">客戶評價</a></li><li><a href="process.html">製作流程</a></li></ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="footer-heading">聯絡資訊</h6>
+          <ul class="footer-links">
+            <li><i class="fas fa-map-marker-alt" style="color:#d4af37;margin-right:8px;"></i>台北市松山區南京東路五段55號3樓</li>
+            <li><i class="fas fa-phone" style="color:#d4af37;margin-right:8px;"></i>(02) 2725-1234</li>
+            <li><i class="fas fa-envelope" style="color:#d4af37;margin-right:8px;"></i>hello@blackframe.tw</li>
+            <li><i class="fas fa-clock" style="color:#d4af37;margin-right:8px;"></i>週一至週五 10:00-19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2024 BLACKFRAME 影視工作室. All Rights Reserved.</p></div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="ham" id="menuToggle" aria-label="開啟選單">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Mobile Drawer -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <nav class="mobile-drawer" id="mobileDrawer">
+        <button class="drawer-close" id="drawerClose" aria-label="關閉選單">✕</button>
+        <ul class="drawer-nav">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="about.html">關於我們</a></li>
+            <li><a href="services.html">服務項目</a></li>
+            <li><a href="portfolio.html">作品案例</a></li>
+            <li><a href="reviews.html">客戶評價</a></li>
+            <li><a href="faq.html">常見問題</a></li>
+            <li><a href="booking.html">預約諮詢</a></li>
+            <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

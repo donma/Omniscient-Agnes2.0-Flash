@@ -1,0 +1,436 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>夜癒 SPA | 紫色療癒之夜 - 頂級芳香療法與身心靈SPA</title>
+  <meta name="description" content="夜癒SPA，城市中的紫色療癒聖殿。提供頂級芳香療法、熱石按摩、草本護理等療程。在深紫與金色的氛圍中，找回身心的平衡與寧靜。立即預約您的療癒之夜。">
+  <meta property="og:title" content="夜癒 SPA | 紫色療癒之夜">
+  <meta property="og:description" content="城市中的紫色療癒聖殿。頂級芳香療法、熱石按摩、禪意冥想。在深紫與金色的氛圍中，找回身心的平衡與寧靜。">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nightspa.example.com/">
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SpaAndHealthClub",
+    "name": "夜癒 SPA",
+    "description": "城市中的紫色療癒聖殿，提供頂級芳香療法、熱石按摩、禪意冥想等療程",
+    "url": "https://nightspa.example.com",
+    "telephone": "+886-2-2888-1234",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "台北市大安區忠孝東路四段100號",
+      "addressLocality": "台北市",
+      "addressRegion": "大安區",
+      "postalCode": "106",
+      "addressCountry": "TW"
+    },
+    "priceRange": "$$$",
+    "openingHours": "Mo-Su 18:00-02:00",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "328"
+    }
+  }
+  </script>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon"><i class="fas fa-spa"></i></span>
+        夜癒 SPA
+      </a>
+      <nav>
+        <ul class="nav-main">
+          <li><a href="index.html" class="active">首頁</a></li>
+          <li><a href="about.html">品牌故事</a></li>
+          <li><a href="services.html">療程項目</a></li>
+          <li><a href="portfolio.html">空間環境</a></li>
+          <li><a href="reviews.html">顧客回饋</a></li>
+          <li><a href="booking.html">預約體驗</a></li>
+          <li><a href="faq.html">常見問題</a></li>
+          <li><a href="blog.html">選物文章</a></li>
+          <li><a href="contact.html">聯絡我們</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn-primary btn-sm">預約療程</a>
+        <button class="hamburger" aria-label="選單">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-overlay"></div>
+  <aside class="mobile-drawer">
+    <ul class="mobile-nav">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="about.html">品牌故事</a></li>
+      <li><a href="services.html">療程項目</a></li>
+      <li><a href="portfolio.html">空間環境</a></li>
+      <li><a href="reviews.html">顧客回饋</a></li>
+      <li><a href="booking.html">預約體驗</a></li>
+      <li><a href="faq.html">常見問題</a></li>
+      <li><a href="blog.html">選物文章</a></li>
+      <li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+  </aside>
+
+  <!-- Hero: Full-Screen Centered -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-overline">Night Healing Spa</span>
+      <h1>在紫色的夜色中<br>找回<span>內在的寧靜</span></h1>
+      <p>夜癒SPA，一座藏於都市深處的療癒聖殿。以紫色為引，帶您穿越白晝的喧囂，進入身心靈深度修復的私密空間。</p>
+      <div class="hero-buttons">
+        <a href="booking.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> 預約療癒</a>
+        <a href="services.html" class="btn btn-outline-white"><i class="fas fa-spa"></i> 探索療程</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator"><span></span></div>
+  </section>
+
+  <!-- Immersive Feature Strip (horizontal, no card grid) -->
+  <section class="immersive-strip">
+    <div class="immersive-strip-item">
+      <div class="strip-icon"><i class="fas fa-leaf"></i></div>
+      <h3>天然有機原料</h3>
+      <p>嚴選法國格拉斯玫瑰、紐西蘭麥盧卡蜂蜜，堅持100%天然有機認證。</p>
+    </div>
+    <div class="immersive-strip-item">
+      <div class="strip-icon"><i class="fas fa-hand-holding-heart"></i></div>
+      <h3>五年以上專業治療師</h3>
+      <p>融合東方傳統技法與西方現代芳療，每位治療師均經嚴格認證。</p>
+    </div>
+    <div class="immersive-strip-item">
+      <div class="strip-icon"><i class="fas fa-moon"></i></div>
+      <h3>專屬夜間療癒時空</h3>
+      <p>日落後開放的私密空間，在燭光與薰香中，讓一天的疲憊隨夜色消散。</p>
+    </div>
+  </section>
+
+  <!-- Full-Width Image + Text: Brand Story (Left Image) -->
+  <section class="fullwidth-split">
+    <div class="fullwidth-split-image">
+      <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=900&q=80" alt="夜癒SPA療癒空間">
+    </div>
+    <div class="fullwidth-split-content">
+      <span class="section-label">品牌故事</span>
+      <h2>在夜色中，<br>找回自己的節奏</h2>
+      <p>夜癒SPA成立於2018年，源於創辦人林雅婷對東方療癒文化的熱愛。她相信，真正的療癒不僅是身體的放鬆，更是心靈的歸屬。</p>
+      <p>我們選擇在夜晚營業，因為我們知道，這是一天中最需要被溫柔以待的時刻。當城市的喧囂逐漸沉澱，您值得擁有一個專屬於自己的寧靜空間。</p>
+      <a href="about.html" class="btn btn-outline" style="margin-top:1rem;">閱讀完整故事 <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Full-Width Image + Text: Experience (Right Image - Reversed) -->
+  <section class="fullwidth-split" style="direction:rtl;">
+    <div class="fullwidth-split-image" style="direction:ltr;">
+      <img src="https://images.unsplash.com/photo-1544161515-2ab606064d98?w=900&q=80" alt="夜癒療程體驗">
+    </div>
+    <div class="fullwidth-split-content">
+      <span class="section-label">療癒體驗</span>
+      <h2>每一寸肌膚，<br>都值得被溫柔以待</h2>
+      <p>從踏入大門的那一刻起，薰衣草與檀香的氣息便將您環繞。溫暖的燭光、柔軟的絲絨沙發、低迴的冥想音樂——每一處細節都在告訴您：放下吧，這裡是您的避風港。</p>
+      <p>我們的治療師會根據當日的身体状况與情緒狀態，為您調整療程手法與精油配方，確保每一次到訪都是獨一無二的療癒旅程。</p>
+      <a href="services.html" class="btn btn-outline" style="margin-top:1rem;">探索療程項目 <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- Parallax Divider -->
+  <section class="parallax-section" style="background-image: url('https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=1920&q=80);">
+    <div class="container" style="text-align:center; max-width:700px;">
+      <span class="section-label" style="color:var(--color-accent);font-size:0.8rem;letter-spacing:5px;text-transform:uppercase;margin-bottom:1.5rem;display:block;">療癒哲學</span>
+      <h2 style="color:var(--color-cream);margin-bottom:1.5rem;">「真正的療癒，是從接納自己的疲憊開始。」</h2>
+      <p style="color:var(--color-lavender);font-size:1.05rem;line-height:2;">夜癒SPA相信，每個人都有權利在忙碌的生活中按下暫停鍵。我們不提供速效的魔法，只提供一段專屬於您的、不被打擾的療癒時光。</p>
+    </div>
+  </section>
+
+  <!-- Services: Image-Heavy Showcase Cards -->
+  <section class="section-padding" style="background: var(--color-bg-alt);">
+    <div class="container">
+      <div class="section-title">
+        <h2>精選療程</h2>
+        <p>從經典芳香療法到創新草本護理，每一項療程都承載著我們對療癒的深刻理解</p>
+      </div>
+      <div class="service-showcase">
+        <div class="service-showcase-card">
+          <div class="service-showcase-img">
+            <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=700&q=80" alt="夜語芳香療法">
+            <span class="service-duration">90 分鐘</span>
+          </div>
+          <div class="service-showcase-body">
+            <h3>夜語芳香療法</h3>
+            <p>以法國格拉斯玫瑰精油為基底，搭配獨家按摩手法，深層舒緩肌肉緊繃，同時調節情緒與睡眠品質。我們的招牌療程，深受老客戶喜愛。</p>
+            <div class="price">NT$ 3,800 <small>/ 次</small></div>
+          </div>
+        </div>
+        <div class="service-showcase-card">
+          <div class="service-showcase-img">
+            <img src="https://images.unsplash.com/photo-1544161515-2ab606064d98?w=700&q=80" alt="禪境熱石按摩">
+            <span class="service-duration">120 分鐘</span>
+          </div>
+          <div class="service-showcase-body">
+            <h3>禪境熱石按摩</h3>
+            <p>源自夏威夷的熱石療法，將加熱的火山岩置於關鍵穴位，溫熱滲透至肌肉深層，釋放累積壓力。適合長期肩頸緊繃的都市人。</p>
+            <div class="price">NT$ 4,500 <small>/ 次</small></div>
+          </div>
+        </div>
+        <div class="service-showcase-card">
+          <div class="service-showcase-img">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=700&q=80" alt="月光草本護理">
+            <span class="service-duration">60 分鐘</span>
+          </div>
+          <div class="service-showcase-body">
+            <h3>月光草本護理</h3>
+            <p>結合台灣在地草本植物，以溫熱敷墊與推拿手法，促進血液循環、增強免疫力。特別適合長期疲勞、氣血不足者。</p>
+            <div class="price">NT$ 2,800 <small>/ 次</small></div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:3.5rem;">
+        <a href="services.html" class="btn btn-outline">查看全部療程 <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats-bar">
+    <div class="stat-item">
+      <span class="number" data-count="7">0</span>
+      <span class="label">年深耕經驗</span>
+    </div>
+    <div class="stat-item">
+      <span class="number" data-count="50000">0</span>
+      <span class="label">服務人次</span>
+    </div>
+    <div class="stat-item">
+      <span class="number" data-count="98">0</span>
+      <span class="label">滿意百分比 %</span>
+    </div>
+    <div class="stat-item">
+      <span class="number" data-count="15">0</span>
+      <span class="label">專業治療師</span>
+    </div>
+  </section>
+
+  <!-- Gallery: Space Aesthetics -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title">
+        <h2>空間美學</h2>
+        <p>每一處設計，都為了營造最舒適的療癒環境。點擊圖片可查看全貌。</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item wide" data-label="主廳 · 薰香冥想室">
+          <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=800&q=80" alt="薰香冥想室">
+        </div>
+        <div class="gallery-item" data-label="燭光按摩房">
+          <img src="https://images.unsplash.com/photo-1544161515-2ab606064d98?w=600&q=80" alt="燭光按摩房">
+        </div>
+        <div class="gallery-item" data-label="禪意庭園">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80" alt="禪意庭園">
+        </div>
+        <div class="gallery-item tall" data-label="精油展示區">
+          <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=600&q=80" alt="精油展示區">
+        </div>
+        <div class="gallery-item" data-label="雙人療程房">
+          <img src="https://images.unsplash.com/photo-1544161515-2ab606064d98?w=600&q=80" alt="雙人療程房">
+        </div>
+        <div class="gallery-item" data-label="放鬆茶區">
+          <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80" alt="放鬆茶區">
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="portfolio.html" class="btn btn-outline">探索全部空間 <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials: Quote-Style -->
+  <section class="section-padding" style="background: var(--color-bg-alt);">
+    <div class="container">
+      <div class="section-title">
+        <h2>顧客心聲</h2>
+        <p>來自真實顧客的療癒體驗分享</p>
+      </div>
+      <div class="testimonial-quote-section">
+        <div class="testimonial-quote">
+          <div class="quote-mark">"</div>
+          <div class="quote-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <blockquote>第一次來夜癒就被這裡的氛圍深深吸引。從踏入大門的那一刻起，薰香的味道就讓人完全放鬆。夜語芳香療法真的名不虛傳，做完之後一整年的疲勞都消失了。</blockquote>
+          <div class="quote-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="陳小姐" class="quote-avatar">
+            <div class="quote-info">
+              <div class="quote-name">陳小姐</div>
+              <div class="quote-date">2024年12月 · 夜語芳香療法</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;margin-top:3rem;">
+        <div class="testimonial-quote" style="text-align:left;">
+          <div class="quote-stars" style="margin-bottom:1rem;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <blockquote style="font-size:1.1rem;">作為一個長期肩頸痠痛的人，禪境熱石按摩徹底改變了我的生活。治療師的手法非常專業，能準確找到每一個緊繃點。現在已經成為我每月的固定療程。</blockquote>
+          <div class="quote-author" style="justify-content:flex-start;margin-top:1rem;">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="林先生" class="quote-avatar">
+            <div class="quote-info">
+              <div class="quote-name">林先生</div>
+              <div class="quote-date">2025年1月</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-quote" style="text-align:left;">
+          <div class="quote-stars" style="margin-bottom:1rem;"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <blockquote style="font-size:1.1rem;">帶老公來慶祝結婚紀念日，雙人療程房的設計很貼心。兩人在燭光下享受按摩的感覺真的很浪漫。夜癒不只是SPA，更是一種生活品味的體現。</blockquote>
+          <div class="quote-author" style="justify-content:flex-start;margin-top:1rem;">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="王太太" class="quote-avatar">
+            <div class="quote-info">
+              <div class="quote-name">王太太</div>
+              <div class="quote-date">2025年2月</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem;">
+        <a href="reviews.html" class="btn btn-outline">查看更多評價 <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-title">
+        <h2>選物文章</h2>
+        <p>關於療癒生活的靈感與知識分享</p>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card">
+          <div class="blog-card-img">
+            <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?w=600&q=80" alt="燭光與香氛的療癒力量">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta"><span><i class="far fa-calendar"></i> 2025-03-15</span><span><i class="far fa-folder"></i> 香氛知識</span></div>
+            <h3><a href="blog-detail.html">燭光與香氛：夜晚療癒的雙重奏</a></h3>
+            <p>研究顯示，溫暖的燭光與適度的香氛能有效降低皮質醇水平，幫助身體進入放鬆狀態。</p>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-img">
+            <img src="https://images.unsplash.com/photo-1544161515-2ab606064d98?w=600&q=80" alt="精油入門指南">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta"><span><i class="far fa-calendar"></i> 2025-02-28</span><span><i class="far fa-folder"></i> 精油指南</span></div>
+            <h3><a href="blog-detail.html">精油入門：認識七種最實用的療癒精油</a></h3>
+            <p>從薰衣草到甜橙，從佛手柑到玫瑰，介紹七種最適合初學者嘗試的精油及其功效。</p>
+          </div>
+        </div>
+        <div class="blog-card">
+          <div class="blog-card-img">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80" alt="禪意冥想">
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-card-meta"><span><i class="far fa-calendar"></i> 2025-02-10</span><span><i class="far fa-folder"></i> 冥想練習</span></div>
+            <h3><a href="blog-detail.html">五分鐘禪意冥想：每天都能做的自我照顧</a></h3>
+            <p>不需要專門的時間和場地，每天只需五分鐘，透過簡單的呼吸練習就能有效減輕壓力。</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:3rem;">
+        <a href="blog.html" class="btn btn-outline">閱讀更多文章 <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>開啟您的療癒之夜</h2>
+        <p>首次到訪的您，可享專屬新客優惠。讓我們用最深情的雙手，撫平您所有的疲憊。</p>
+        <a href="booking.html" class="btn btn-primary"><i class="fas fa-calendar-check"></i> 立即預約</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon"><i class="fas fa-spa"></i></span>
+            夜癒 SPA
+          </a>
+          <p>在城市深處，為您保留一方寧靜。每晚六点至凌晨兩点，等待懂得放慢腳步的你。</p>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-line"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>療程項目</h4>
+          <ul>
+            <li><a href="services.html">夜語芳香療法</a></li>
+            <li><a href="services.html">禪境熱石按摩</a></li>
+            <li><a href="services.html">月光草本護理</a></li>
+            <li><a href="services.html">星輝面部護理</a></li>
+            <li><a href="services.html">雲朵足部護理</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>關於夜癒</h4>
+          <ul>
+            <li><a href="about.html">品牌故事</a></li>
+            <li><a href="portfolio.html">空間環境</a></li>
+            <li><a href="reviews.html">顧客回饋</a></li>
+            <li><a href="faq.html">常見問題</a></li>
+            <li><a href="blog.html">選物文章</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>聯絡我們</h4>
+          <ul>
+            <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i> 台北市大安區忠孝東路四段100號</a></li>
+            <li><a href="tel:+886228881234"><i class="fas fa-phone"></i> (02) 2888-1234</a></li>
+            <li><a href="mailto:hello@nightspa.tw"><i class="fas fa-envelope"></i> hello@nightspa.tw</a></li>
+            <li><a href="booking.html"><i class="fas fa-clock"></i> 18:00 - 02:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 夜癒 SPA. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="回到頂部"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

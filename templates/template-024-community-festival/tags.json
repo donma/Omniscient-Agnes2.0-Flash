@@ -1,0 +1,15 @@
+{
+  "id": "template-024",
+  "name": "Community Festival",
+  "industryCategory": "活動組織",
+  "industry": ["社區活動", "節慶", "非營利組織"],
+  "colors": ["淺色底", "高彩度", "節慶風"],
+  "backgroundMode": "light",
+  "features": ["活動報名", "演出阵容", "日程表", "志工招募", "FAQ", "表單假送出", "強 SEO", "Organization Schema", "圖片豐富"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

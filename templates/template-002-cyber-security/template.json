@@ -1,0 +1,36 @@
+{
+  "template_id": "T002",
+  "name": "Cyber Security",
+  "version": "1.0.0",
+  "author": "ShieldTech",
+  "description": "Professional cyber security template with deep blue-black tech design, data visualization aesthetic, and dashboard-first layout.",
+  "design_language": {
+    "colors": {
+      "deep_navy": "#0a1628",
+      "dark_blue": "#0f2140",
+      "electric_blue": "#00a8ff",
+      "cyan_accent": "#00e5ff",
+      "white": "#ffffff"
+    },
+    "background": "#0a1628",
+    "cards": "#0f2140",
+    "border_radius": "sharp (clipped corners)",
+    "grid_pattern": true,
+    "data_visualization": true
+  },
+  "frameworks": ["Bootstrap 5", "Font Awesome 6"],
+  "fonts": ["Noto Sans TC"],
+  "pages": 12,
+  "features": [
+    "Fixed header with hexagonal logo",
+    "Mobile hamburger drawer (right side)",
+    "Animated stat counters",
+    "FAQ accordion",
+    "Back-to-top button",
+    "Grid pattern background",
+    "Sharp angular cards with clip-path",
+    "Trust indicator section",
+    "4-column footer",
+    "SEO optimized with Schema.org JSON-LD"
+  ]
+}

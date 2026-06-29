@@ -1,0 +1,11 @@
+{
+  "tags": ["spa", "wellness", "night-spa", "healing", "aromatherapy", "massage", "relaxation", "nature", "organic", "green", "meditation", "zen", "self-care", "beauty", "premium"],
+  "category": "health-wellness",
+  "industry": ["spa", "wellness-center", "beauty-salon", "meditation-studio"],
+  "language": "zh-TW",
+  "layout": "single-page-multiple-pages",
+  "complexity": "standard",
+  "responsive": true,
+  "accessibility": true,
+  "seo_friendly": true
+}

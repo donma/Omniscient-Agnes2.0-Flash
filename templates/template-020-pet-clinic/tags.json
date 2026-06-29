@@ -1,0 +1,15 @@
+{
+  "id": "template-020",
+  "name": "Pet Clinic",
+  "industryCategory": "寵物服務",
+  "industry": ["寵物醫院", "寵物診所", "動物醫療"],
+  "colors": ["淺色底", "白綠色", "溫暖專業"],
+  "backgroundMode": "light",
+  "features": ["診療服務展示", "線上預約", "醫師團隊", "FAQ", "表單假送出", "強 SEO", "VeterinaryCare Schema", "圖片豐富"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

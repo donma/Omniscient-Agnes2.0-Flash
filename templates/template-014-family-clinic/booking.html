@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW" lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>線上掛號 - 康護診所 | 快速預約門診</title>
+  <meta name="description" content="康護診所線上掛號系統，快速預約內科、兒科、骨科、皮膚科門診。填寫基本資料即可安排看診時間。">
+  <meta property="og:title" content="線上掛號 - 康護診所">
+  <meta property="og:description" content="快速線上掛號，預約各科門診時間。">
+  <meta property="og:type" content="website">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.kanghu-clinic.com.tw/booking.html">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalClinic",
+    "name": "康護診所",
+    "bookingUrl": "https://www.kanghu-clinic.com.tw/booking.html"
+  }
+  </script>
+</head>
+<body>
+  <header class="fixed-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">康護診所<span>KANGHU CLINIC</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">首頁</a></li>
+        <li><a href="about.html">關於我們</a></li>
+        <li><a href="services.html">科室服務</a></li>
+        <li><a href="portfolio.html">醫師團隊</a></li>
+        <li><a href="booking.html" class="active">線上掛號</a></li>
+        <li><a href="reviews.html">患者回饋</a></li>
+        <li><a href="faq.html">常見問題</a></li>
+        <li><a href="blog.html">選物文章</a></li>
+        <li><a href="contact.html">聯絡我們</a></li>
+        <li><a href="booking.html" class="btn-primary-custom">線上掛號</a></li>
+      </ul>
+      <button class="hamburger" aria-label="開啟選單"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <div class="drawer-overlay"></div>
+  <div class="mobile-drawer">
+    <button class="drawer-close" aria-label="關閉選單">&times;</button>
+    <ul class="mobile-nav">
+      <li><a href="index.html">首頁</a></li><li><a href="about.html">關於我們</a></li><li><a href="services.html">科室服務</a></li><li><a href="portfolio.html">醫師團隊</a></li><li><a href="booking.html">線上掛號</a></li><li><a href="reviews.html">患者回饋</a></li><li><a href="faq.html">常見問題</a></li><li><a href="blog.html">選物文章</a></li><li><a href="contact.html">聯絡我們</a></li>
+    </ul>
+  </div>
+  <main>
+    <div class="page-header">
+      <div class="container"><h1>線上掛號</h1><p class="breadcrumb"><a href="index.html">首頁</a> / 線上掛號</p></div>
+    </div>
+    <section class="section">
+      <div class="container">
+        <div class="section-title"><h2>預約您的門診時間</h2><p>填寫以下資訊即可完成掛號，我們會盡快為您安排適合的看診時間</p></div>
+        <div class="booking-form">
+          <form id="bookingForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="name">姓名 *</label>
+                  <input type="text" id="name" name="name" required placeholder="請輸入您的姓名">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="phone">聯絡電話 *</label>
+                  <input type="tel" id="phone" name="phone" required placeholder="例如：0912-345-678">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="email">電子信箱</label>
+                  <input type="email" id="email" name="email" placeholder="example@email.com">
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="bday">出生日期 *</label>
+                  <input type="date" id="bday" name="bday" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="dept">選擇科別 *</label>
+                  <select id="dept" name="dept" required>
+                    <option value="">請選擇科別</option>
+                    <option value="internal">內科</option>
+                    <option value="pediatrics">兒科</option>
+                    <option value="orthopedics">骨科</option>
+                    <option value="dermatology">皮膚科</option>
+                    <option value="tcm">中醫科</option>
+                    <option value="checkup">健康檢查</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="doctor">選擇醫師（選填）</label>
+                  <select id="doctor" name="doctor">
+                    <option value="">不指定醫師</option>
+                    <option value="lin">林志豪 醫師</option>
+                    <option value="chen">陳雅琪 醫師</option>
+                    <option value="wang">王建明 醫師</option>
+                    <option value="chang">張美玲 醫師</option>
+                    <option value="huang">黃偉哲 醫師</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="date">希望看診日期 *</label>
+                  <input type="date" id="date" name="date" required>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="form-group">
+                  <label for="time">希望看診時段 *</label>
+                  <select id="time" name="time" required>
+                    <option value="">請選擇時段</option>
+                    <option value="morning">上午 09:00 - 10:00</option>
+                    <option value="mid-morning">上午 10:00 - 11:00</option>
+                    <option value="afternoon">下午 14:00 - 15:00</option>
+                    <option value="late-afternoon">下午 15:00 - 16:00</option>
+                    <option value="evening">晚上 18:00 - 19:00</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-group">
+                  <label for="symptoms">症狀描述</label>
+                  <textarea id="symptoms" name="symptoms" rows="4" placeholder="請簡述您的症狀或不適情況，方便醫師提前做好準備..."></textarea>
+                </div>
+              </div>
+              <div class="col-12 text-center mt-4">
+                <button type="submit" class="btn-primary-custom" style="font-size:1.05rem;padding:14px 50px;">確認掛號</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col"><h4>康護診所</h4><p>專業的家庭醫療診所。</p></div>
+        <div class="footer-col"><h4>快速連結</h4><a href="about.html">關於我們</a><a href="services.html">科室服務</a><a href="portfolio.html">醫師團隊</a><a href="booking.html">線上掛號</a></div>
+        <div class="footer-col"><h4>科室服務</h4><a href="services.html">內科</a><a href="services.html">兒科</a><a href="services.html">骨科</a><a href="services.html">皮膚科</a></div>
+        <div class="footer-col"><h4>聯絡資訊</h4><p>台北市大安區健康路123號</p><p>(02) 2345-6789</p></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2024 康護診所 版權所有</p></div>
+    </div>
+  </footer>
+  <button class="back-to-top" aria-label="回到頂部"><i class="fas fa-chevron-up"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

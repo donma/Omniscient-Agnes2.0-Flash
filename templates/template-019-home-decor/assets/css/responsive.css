@@ -1,0 +1,272 @@
+/* ============================================
+   LIFE STYLE LIVING - Responsive Styles
+   ============================================ */
+
+/* --- Tablet --- */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .hero-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image-wrapper {
+    height: 50vh;
+  }
+
+  .asymmetric-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .asymmetric-grid .item-wide {
+    grid-column: span 1;
+  }
+
+  .asymmetric-grid .item-tall {
+    grid-row: span 1;
+  }
+
+  .collection-scroll {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .story-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .instagram-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .about-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero-img {
+    height: 350px;
+  }
+
+  .founder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-photo {
+    height: 350px;
+  }
+
+  .detail-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step-item {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .step-item.reverse {
+    direction: ltr;
+  }
+
+  .step-image {
+    height: 300px;
+  }
+
+  .blog-featured-card {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-featured-img {
+    min-height: 300px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-item.tall .portfolio-item-img {
+    min-height: 350px;
+  }
+
+  .masonry-grid {
+    columns: 2;
+  }
+
+  .category-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 64px;
+    --spacing-xl: 2.5rem;
+    --spacing-xxl: 4rem;
+  }
+
+  .nav-menu,
+  .header-cta {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hero-editorial {
+    min-height: auto;
+    padding-top: calc(var(--header-height) + var(--spacing-lg));
+    padding-bottom: var(--spacing-lg);
+  }
+
+  .hero-image-wrapper {
+    height: 40vh;
+  }
+
+  .asymmetric-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-scroll {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .collection-item-img {
+    height: 250px;
+  }
+
+  .story-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-card-img {
+    height: 280px;
+  }
+
+  .instagram-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .masonry-grid {
+    columns: 1;
+  }
+
+  .product-sub-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-type-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form {
+    padding: var(--spacing-md);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    text-align: center;
+  }
+
+  .article-hero-img {
+    height: 250px;
+  }
+
+  .article-meta {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+
+  .detail-hero-img {
+    height: 300px;
+  }
+
+  .category-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-item-img {
+    min-height: 250px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .founder-quote {
+    font-size: 1.1rem;
+  }
+
+  .step-number {
+    font-size: 3rem;
+  }
+
+  .review-score {
+    font-size: 3rem;
+  }
+}
+
+/* --- Small Mobile --- */
+@media (max-width: 480px) {
+  .container {
+    padding: 0 var(--spacing-md);
+  }
+
+  .collection-scroll {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-item-img {
+    height: 300px;
+  }
+
+  .hero-image-wrapper {
+    height: 35vh;
+  }
+
+  .back-to-top {
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "template-021",
+  "name": "Local Farm",
+  "industryCategory": "地方品牌",
+  "industry": ["農場", "有機農業", "地方品牌"],
+  "colors": ["淺色底", "綠色系", "大地色"],
+  "backgroundMode": "light",
+  "features": ["產品展示", "預約表單", "FAQ", "Blog", "表單假送出", "強 SEO", "LocalBusiness Schema", "圖片豐富"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

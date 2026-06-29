@@ -1,0 +1,322 @@
+/* ============================================================
+   NOIR 極致 - Responsive Styles
+   ============================================================ */
+
+@media (max-width: 1199.98px) {
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .instagram-grid {
+        columns: 3;
+    }
+
+    .horizontal-card {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    :root {
+        --header-height: 64px;
+    }
+
+    .navbar-collapse {
+        display: none;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px;
+    }
+
+    .instagram-grid {
+        columns: 2;
+    }
+
+    .horizontal-card {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .horizontal-card .hc-image {
+        min-height: 300px;
+    }
+
+    .horizontal-card .hc-content {
+        padding: 2rem;
+    }
+
+    .horizontal-card .hc-title {
+        font-size: 1.5rem;
+    }
+
+    .process-step {
+        padding: 1.5rem 1rem;
+    }
+
+    .process-number {
+        font-size: 3.5rem;
+    }
+
+    .pullquote {
+        font-size: 1.3rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .footer-noir {
+        padding: 3rem 0 2rem;
+    }
+
+    .py-xl {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+
+    .py-lg {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    .blog-small-card .bsc-image {
+        width: 100px;
+        height: 130px;
+    }
+
+    .testimonial-card {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    :root {
+        --header-height: 56px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+        letter-spacing: 0.1em;
+    }
+
+    .section-subtitle {
+        font-size: 0.7rem;
+        letter-spacing: 0.2em;
+    }
+
+    .collection-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .collection-card {
+        aspect-ratio: 4/3;
+    }
+
+    .collection-card .card-overlay {
+        transform: translateY(0);
+        opacity: 1;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
+    }
+
+    .instagram-grid {
+        columns: 2;
+        column-gap: 2px;
+    }
+
+    .instagram-item {
+        margin-bottom: 2px;
+    }
+
+    .quote-section {
+        padding: 5rem 1.5rem;
+    }
+
+    .quote-text {
+        font-size: 1.1rem;
+    }
+
+    .quote-mark {
+        font-size: 3rem;
+    }
+
+    .btn-noir,
+    .btn-noir-outline,
+    .btn-noir-dark {
+        padding: 0.9rem 2rem;
+        font-size: 0.7rem;
+    }
+
+    .horizontal-card .hc-content {
+        padding: 1.5rem;
+    }
+
+    .horizontal-card .hc-title {
+        font-size: 1.3rem;
+    }
+
+    .testimonial-card {
+        padding: 1.5rem;
+    }
+
+    .testimonial-quote-mark {
+        font-size: 3rem;
+    }
+
+    .testimonial-text {
+        font-size: 0.9rem;
+    }
+
+    .process-step {
+        padding: 1rem;
+    }
+
+    .process-number {
+        font-size: 3rem;
+    }
+
+    .blog-small-card {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .blog-small-card .bsc-image {
+        width: 100%;
+        height: 200px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        border: none;
+    }
+
+    .newsletter-form input {
+        border: 1px solid var(--black);
+        margin-bottom: 0.5rem;
+    }
+
+    .newsletter-form button {
+        border: 1px solid var(--black);
+    }
+
+    .store-info-card {
+        padding: 1.5rem;
+    }
+
+    .article-header-image {
+        max-height: 300px;
+    }
+
+    .back-to-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 40px;
+        height: 40px;
+    }
+
+    .mobile-drawer {
+        width: 100%;
+        max-width: none;
+    }
+
+    .mobile-drawer {
+        padding: 80px 2rem 2rem;
+    }
+
+    .page-header {
+        padding-top: calc(var(--header-height) + 2.5rem);
+        padding-bottom: 2.5rem;
+    }
+
+    .py-xl {
+        padding-top: 3.5rem;
+        padding-bottom: 3.5rem;
+    }
+
+    .py-lg {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    .py-md {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .footer-noir .col-lg-3 {
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-fullscreen .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-fullscreen .hero-desc {
+        font-size: 0.9rem;
+    }
+
+    .product-card .product-info {
+        padding: 1rem 0.5rem;
+    }
+
+    .product-card .product-name {
+        font-size: 0.8rem;
+    }
+
+    .accordion-noir .accordion-button {
+        font-size: 0.9rem;
+    }
+
+    .accordion-noir .accordion-body {
+        font-size: 0.85rem;
+    }
+
+    .pullquote {
+        font-size: 1.1rem;
+        padding: 2.5rem 1rem;
+    }
+
+    .map-container {
+        height: 200px;
+    }
+}
+
+@media (max-width: 374.98px) {
+    .collection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .instagram-grid {
+        columns: 1;
+    }
+
+    .hero-fullscreen .hero-tagline {
+        font-size: 0.65rem;
+        letter-spacing: 0.25em;
+    }
+}
+
+/* Print styles */
+@media print {
+    .navbar-custom,
+    .mobile-drawer,
+    .drawer-overlay,
+    .back-to-top,
+    .footer-noir {
+        display: none !important;
+    }
+
+    body {
+        color: #000;
+        background: #fff;
+    }
+}

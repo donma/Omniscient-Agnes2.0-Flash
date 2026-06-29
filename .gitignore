@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+package-lock.json
+package.json
+
+# Verification scripts
+*_verify.js
+*_qa.js
+*-verify.js
+*-qa.js
+verification-report.json
+final-qa-report.json
+qa-report.json
+triple-verification-report.json
+realistic-qa-report.json
+
+# PowerShell scripts
+*.ps1
+
+# Data directory
+data/
+
+# Temporary files
+*.tmp
+*.log

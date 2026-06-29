@@ -1,0 +1,40 @@
+{
+  "template_id": "T004",
+  "name": "Fitness Coach",
+  "name_zh": "健身教練",
+  "version": "1.0.0",
+  "author": "Sapiens AI",
+  "description": "Dark high contrast fitness coach website template with powerful, aggressive design language",
+  "description_zh": "深色高對比健身教練網站模板，採用強悍有力的設計語言",
+  "design": {
+    "theme": "dark-high-contrast",
+    "primary_color": "#0d0d0d",
+    "secondary_color": "#ffffff",
+    "accent_color": "#ff4d4d",
+    "card_color": "#1a1a1a",
+    "layout_style": "split-hero",
+    "typography": "bold-aggressive"
+  },
+  "frameworks": {
+    "bootstrap": "5.3",
+    "font_awesome": "6.4",
+    "google_fonts": "Noto Sans TC"
+  },
+  "pages": [
+    "index.html",
+    "about.html",
+    "services.html",
+    "service-detail.html",
+    "portfolio.html",
+    "reviews.html",
+    "faq.html",
+    "booking.html",
+    "process.html",
+    "blog.html",
+    "blog-detail.html",
+    "contact.html"
+  ],
+  "navigation_zh": ["首頁", "關於教練", "訓練課程", "學員成果", "預約體驗", "常見問題", "選物文章", "聯絡我們"],
+  "logo": "POWERFIT",
+  "cta_text": "免費體驗課"
+}

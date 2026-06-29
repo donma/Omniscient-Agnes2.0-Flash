@@ -1,0 +1,327 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW" lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE FESTIVAL 2026 - 年度最盛大音樂祭</title>
+  <meta name="description" content="PULSE FESTIVAL 2026 年度音樂祭，8月15-17日台北大佳河濱公園。超過50組國內外藝人演出，三舞台連開三天，立即搶先購票！">
+  <meta property="og:title" content="PULSE FESTIVAL 2026 - 年度最盛大音樂祭">
+  <meta property="og:description" content="8月15-17日，台北大佳河濱公園。50+組藝人、三舞台、三天不間斷音樂盛宴。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pulsefest.example.com">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://pulsefest.example.com">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "PULSE FESTIVAL 2026",
+    "description": "台灣最大戶外音樂祭，三天兩夜音樂盛宴",
+    "startDate": "2026-08-15",
+    "endDate": "2026-08-17",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "台北大佳河濱公園",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "台北市",
+        "addressRegion": "台湾",
+        "streetAddress": "大佳河濱公園"
+      }
+    },
+    "offers": {
+      "@type": "AggregateOffer",
+      "lowPrice": "1800",
+      "highPrice": "6800",
+      "priceCurrency": "TWD"
+    },
+    "performer": [
+      {"@type": "PerformingGroup", "name": "草東沒有派對"},
+      {"@type": "PerformingGroup", "name": "落日飛車"},
+      {"@type": "MusicGroup", "name": "Thao & The Get Down Stay Down"}
+    ]
+  }
+  </script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">PULSE FESTIVAL</a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link active">首頁</a>
+        <a href="lineup.html" class="nav-link">演出陣容</a>
+        <a href="schedule.html" class="nav-link">日程表</a>
+        <a href="tickets.html" class="nav-link">購票須知</a>
+        <a href="venue.html" class="nav-link">場地資訊</a>
+        <a href="faq.html" class="nav-link">常見問題</a>
+        <a href="blog.html" class="nav-link">選物文章</a>
+        <a href="contact.html" class="nav-link">聯絡我們</a>
+      </nav>
+      <a href="tickets.html" class="btn-primary-custom header-cta-desktop">立即購票</a>
+      <button class="hamburger" aria-label="選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Overlay -->
+  <div class="mobile-overlay"></div>
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer">
+    <nav class="mobile-nav">
+      <a href="index.html" class="mobile-nav-link active">首頁</a>
+      <a href="lineup.html" class="mobile-nav-link">演出陣容</a>
+      <a href="schedule.html" class="mobile-nav-link">日程表</a>
+      <a href="tickets.html" class="mobile-nav-link">購票須知</a>
+      <a href="venue.html" class="mobile-nav-link">場地資訊</a>
+      <a href="faq.html" class="mobile-nav-link">常見問題</a>
+      <a href="blog.html" class="mobile-nav-link">選物文章</a>
+      <a href="contact.html" class="mobile-nav-link">聯絡我們</a>
+    </nav>
+    <div class="mobile-cta">
+      <a href="tickets.html" class="btn-primary-custom">立即購票</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1920&q=80" alt="音樂祭舞台">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="stage-light stage-light-1"></div>
+    <div class="stage-light stage-light-2"></div>
+    <div class="stage-light stage-light-3"></div>
+    <div class="hero-content">
+      <p class="hero-date">2026.08.15 — 08.17 &nbsp;|&nbsp; 台北大佳河濱公園</p>
+      <h1 class="hero-title"><span class="text-gradient">PULSE</span><br>FESTIVAL</h1>
+      <p class="hero-subtitle">三天兩夜・三舞台・50+組藝人・不眠音樂盛宴</p>
+      <div class="countdown-container" id="countdown">
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="days">00</span>
+          <span class="countdown-label">天</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="hours">00</span>
+          <span class="countdown-label">時</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="minutes">00</span>
+          <span class="countdown-label">分</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-number" data-unit="seconds">00</span>
+          <span class="countdown-label">秒</span>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="tickets.html" class="btn-primary-custom"><i class="fas fa-ticket"></i> 立即購票</a>
+        <a href="lineup.html" class="btn-outline-custom"><i class="fas fa-users"></i> 查看陣容</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="neon-divider">
+
+  <!-- Lineup Preview -->
+  <section class="section">
+    <div class="container-max">
+      <h2 class="section-title">重磅陣容</h2>
+      <p class="mb-4" style="color:var(--color-gray-light);">超過50組国内外藝人，涵蓋獨立搖滾、電子舞曲、嘻哈饒舌、民謠創作</p>
+      <div class="lineup-grid">
+        <div class="artist-card">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&q=80" alt="草東沒有派對" class="artist-img">
+          <div class="artist-info">
+            <h3 class="artist-name">草東沒有派對</h3>
+            <p class="artist-genre">獨立搖滾</p>
+            <p class="artist-stage"><i class="fas fa-music"></i> 主舞台</p>
+          </div>
+        </div>
+        <div class="artist-card">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&q=80" alt="落日飛車" class="artist-img">
+          <div class="artist-info">
+            <h3 class="artist-name">落日飛車</h3>
+            <p class="artist-genre">Indie Rock / Psychedelic</p>
+            <p class="artist-stage"><i class="fas fa-music"></i> 主舞台</p>
+          </div>
+        </div>
+        <div class="artist-card">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&q=80" alt="Thao & The Get Down Stay Down" class="artist-img">
+          <div class="artist-info">
+            <h3 class="artist-name">Thao & The Get Down</h3>
+            <p class="artist-genre">Indie Pop / Soul</p>
+            <p class="artist-stage"><i class="fas fa-music"></i> 星光舞台</p>
+          </div>
+        </div>
+        <div class="artist-card">
+          <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&q=80" alt="DJ Snake" class="artist-img">
+          <div class="artist-info">
+            <h3 class="artist-name">DJ Snake</h3>
+            <p class="artist-genre">EDM / Electro House</p>
+            <p class="artist-stage"><i class="fas fa-headphones"></i> 電音舞台</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="lineup.html" class="btn-outline-custom">查看全部陣容 <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="neon-divider">
+
+  <!-- Stats -->
+  <section class="section section-alt">
+    <div class="container-max">
+      <div class="stats-row">
+        <div>
+          <div class="stat-number">50+</div>
+          <div class="stat-label">演出藝人</div>
+        </div>
+        <div>
+          <div class="stat-number">3</div>
+          <div class="stat-label">主題舞台</div>
+        </div>
+        <div>
+          <div class="stat-number">3</div>
+          <div class="stat-label">天不間斷</div>
+        </div>
+        <div>
+          <div class="stat-number">30K</div>
+          <div class="stat-label">參與人數</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Preview -->
+  <section class="section">
+    <div class="container-max">
+      <h2 class="section-title">日程快覽</h2>
+      <div class="schedule-list">
+        <div class="schedule-item">
+          <div class="schedule-time">18:00</div>
+          <div class="schedule-details">
+            <h4>開場儀式</h4>
+            <p>燈光秀與開幕表演，正式揭開音樂祭序幕</p>
+            <span class="schedule-stage-badge">主舞台</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-time">19:30</div>
+          <div class="schedule-details">
+            <h4>草東沒有派對</h4>
+            <p>台灣最具代表性的獨立樂團，帶來年度最強現場</p>
+            <span class="schedule-stage-badge">主舞台</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-time">21:00</div>
+          <div class="schedule-details">
+            <h4>落日飛車</h4>
+            <p>浪漫迷幻的Indie Rock現場，必見壓軸演出</p>
+            <span class="schedule-stage-badge">主舞台</span>
+          </div>
+        </div>
+        <div class="schedule-item">
+          <div class="schedule-time">22:30</div>
+          <div class="schedule-details">
+            <h4>DJ Snake</h4>
+            <p>國際知名電音製作人，帶你進入狂熱舞池</p>
+            <span class="schedule-stage-badge">電音舞台</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="schedule.html" class="btn-outline-custom">完整日程表 <i class="fas fa-calendar-alt"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Preview -->
+  <section class="section section-alt">
+    <div class="container-max">
+      <h2 class="section-title centered">精彩回顧</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&q=80" alt="音樂祭現場"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&q=80" alt="舞台燈光"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&q=80" alt="觀眾熱情"></div>
+        <div class="gallery-item"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=500&q=80" alt="樂隊演出"></div>
+      </div>
+      <div class="text-center mt-4">
+        <a href="gallery.html" class="btn-outline-custom">更多照片 <i class="fas fa-images"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section" style="text-align:center;">
+    <div class="container-max">
+      <h2 class="mb-3">準備好迎接音樂之夜了嗎？</h2>
+      <p class="mb-4" style="color:var(--color-gray-light); max-width:600px; margin:0 auto 2rem;">早鳥票限時優惠中，售完即恢復原價。不要錯過這個夏天的音樂盛宴！</p>
+      <a href="tickets.html" class="btn-primary-custom" style="font-size:1.1rem; padding:1rem 3rem;"><i class="fas fa-fire"></i> 搶先購票</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">PULSE FESTIVAL</a>
+        <p class="footer-desc">台灣最具指標性的年度戶外音樂祭，致力於打造世界級的音樂體驗。從獨立搖滾到電子舞曲，從本土創作到國際巨星，每一場都是難忘的瞬間。</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="LINE"><i class="fab fa-line"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">快速連結</h4>
+        <ul class="footer-links">
+          <li><a href="lineup.html">演出陣容</a></li>
+          <li><a href="schedule.html">日程表</a></li>
+          <li><a href="tickets.html">購票須知</a></li>
+          <li><a href="venue.html">場地資訊</a></li>
+          <li><a href="gallery.html">精彩回顧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">實用資訊</h4>
+        <ul class="footer-links">
+          <li><a href="faq.html">常見問題</a></li>
+          <li><a href="contact.html">聯絡我們</a></li>
+          <li><a href="blog.html">選物文章</a></li>
+          <li><a href="about.html">關於我們</a></li>
+          <li><a href="sponsor.html">贊助合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">聯絡方式</h4>
+        <ul class="footer-links">
+          <li><i class="fas fa-envelope me-2" style="color:var(--color-purple);"></i> hello@pulsefest.tw</li>
+          <li><i class="fas fa-phone me-2" style="color:var(--color-purple);"></i> 02-2881-2020</li>
+          <li><i class="fas fa-map-marker-alt me-2" style="color:var(--color-purple);"></i> 台北市中山區大佳河濱公園</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PULSE FESTIVAL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="回到頂部"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

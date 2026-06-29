@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "home-decor",
+    "label": "Home Decor"
+  },
+  {
+    "tag": "interior-design",
+    "label": "Interior Design"
+  },
+  {
+    "tag": "lifestyle",
+    "label": "Lifestyle"
+  },
+  {
+    "tag": "warm-aesthetic",
+    "label": "Warm Aesthetic"
+  },
+  {
+    "tag": "magazine-layout",
+    "label": "Magazine Layout"
+  },
+  {
+    "tag": "traditional-chinese",
+    "label": "Traditional Chinese"
+  },
+  {
+    "tag": "bootstrap-5",
+    "label": "Bootstrap 5"
+  },
+  {
+    "tag": "responsive",
+    "label": "Responsive"
+  },
+  {
+    "tag": "seo-ready",
+    "label": "SEO Ready"
+  },
+  {
+    "tag": "schema-org",
+    "label": "Schema.org JSON-LD"
+  },
+  {
+    "tag": "editorial",
+    "label": "Editorial"
+  },
+  {
+    "tag": "natural-materials",
+    "label": "Natural Materials"
+  }
+]

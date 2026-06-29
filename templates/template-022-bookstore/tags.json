@@ -1,0 +1,15 @@
+{
+  "id": "template-022",
+  "name": "Bookstore",
+  "industryCategory": "地方品牌",
+  "industry": ["書店", "文化空間", "地方品牌"],
+  "colors": ["淺色底", "暖棕色", "紙感"],
+  "backgroundMode": "light",
+  "features": ["書籍推薦", "活動報名", "門市據點", "FAQ", "Blog", "表單假送出", "強 SEO", "LocalBusiness Schema", "圖片豐富"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

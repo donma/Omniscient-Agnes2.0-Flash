@@ -1,0 +1,67 @@
+/* ============================================
+   Prestige Motors - Responsive Styles
+   ============================================ */
+
+@media (max-width: 1200px) {
+  .container { max-width: 960px; }
+}
+
+@media (max-width: 992px) {
+  .container { max-width: 720px; }
+  .car-models-grid { grid-template-columns: 1fr; }
+  .service-grid { grid-template-columns: 1fr; }
+  .portfolio-grid { grid-template-columns: 1fr; }
+  .review-grid { grid-template-columns: 1fr; }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .blog-grid { grid-template-columns: 1fr; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .stat-number { font-size: 2rem; }
+}
+
+@media (max-width: 768px) {
+  .navbar { padding: 12px 0; }
+  .logo { font-size: 1.2rem; letter-spacing: 2px; }
+  .hero { min-height: 80vh; padding: 100px 15px 60px; }
+  .hero-badge { font-size: 0.65rem; padding: 5px 15px; }
+  .hero-title { font-size: 2rem; }
+  .hero-desc { font-size: 0.95rem; }
+  .section { padding: 50px 0; }
+  .section-title { font-size: 1.8rem; }
+  .page-hero { padding: 140px 0 60px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .contact-grid { gap: 40px; }
+  .brand-story-grid { gap: 30px; }
+  .brand-story-content h2 { font-size: 1.8rem; }
+  .brand-values { grid-template-columns: 1fr; }
+  .process-timeline::before { left: 20px; }
+  .process-step { gap: 15px; }
+  .process-number { width: 40px; height: 40px; font-size: 1rem; }
+  .cta-banner { padding: 60px 0; }
+  .testdrive-form { padding: 25px 15px; }
+  .mobile-drawer { width: 280px; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 15px; }
+  .hero-title { font-size: 1.6rem; }
+  .hero-buttons { flex-direction: column; width: 100%; }
+  .hero-buttons .cta-btn,
+  .hero-buttons .btn-outline { width: 100%; text-align: center; }
+  .car-model-info { padding: 20px; }
+  .car-model-specs { gap: 10px; }
+  .stat-number { font-size: 1.8rem; }
+  .team-grid { grid-template-columns: 1fr; }
+  .blog-card-body { padding: 20px; }
+}
+
+@media (max-width: 768px) and (orientation: landscape) {
+  .hero { min-height: auto; padding: 120px 20px 60px; }
+  .page-hero { padding: 120px 0 50px; }
+}
+
+@media print {
+  .fixed-header, .back-to-top, .hamburger, .mobile-drawer, .mobile-drawer-overlay { display: none !important; }
+  body { background: #fff; color: #000; }
+  .section { padding: 30px 0; }
+}

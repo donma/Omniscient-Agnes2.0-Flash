@@ -1,0 +1,30 @@
+{
+    "id": "T003",
+    "name": "Fashion Boutique",
+    "nameZh": "極致時尚精品",
+    "version": "1.0.0",
+    "description": "Ultra-minimal black and white fashion boutique template with editorial design aesthetic",
+    "descriptionZh": "極簡黑白時尚精品模板，採用編輯設計美學",
+    "category": "ecommerce",
+    "subcategory": "fashion-boutique",
+    "theme": {
+        "colors": ["#000000", "#ffffff", "#1a1a1a", "#f5f5f5"],
+        "monochrome": true,
+        "borderRadius": 0,
+        "designStyle": "editorial-minimal"
+    },
+    "frameworks": ["Bootstrap 5", "Font Awesome 6", "Google Fonts"],
+    "language": "zh-Hant",
+    "pages": 12,
+    "files": 17,
+    "features": [
+        "Fixed header with navigation",
+        "Mobile drawer menu",
+        "Responsive design",
+        "Back to top button",
+        "Fade-in animations",
+        "SEO optimized",
+        "Schema.org markup",
+        "Social media integration"
+    ]
+}
